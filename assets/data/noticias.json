@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:52:03.509209+00:00",
+  "updated_at": "2026-12-11T00:07:37.570485+00:00",
   "status": "partial",
   "description": "Titulares y enlaces; el contenido completo permanece en el medio original.",
   "groups": [
@@ -10,17 +10,6 @@
       "type": "Web",
       "homepage": "https://lacalle.com.ar/",
       "items": [
-        {
-          "title": "Florencia Mutio brindará una clínica de hockey para jóvenes deportistas en Concepción del Uruguay - lacalle.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVHUWZ2NDM0TnB2aXR4QXhDYVlsejRrd1hWXzRTVWllQ1hSUXVUZlp2a3NJdjVieE1XeWFNZXlFa3pwMDlNeTVhRl9NbXZzU3hiMW1raF9tdkxpUDd2SHFraTQ4cVZ4NXFIaXVDUFNuN3FfUG9sb09vUkRwOWFhNXA1eExCcUVoNDZFT2dsN2NSNTBiWF9HS3FZTy0ySFQ4ZGswVURINV9neE43eHFGQjJJTDVET0duelRMbUlB?oc=5",
-          "summary": "Florencia Mutio brindará una clínica de hockey para jóvenes deportistas en Concepción del Uruguay lacalle.com.ar",
-          "published": "2026-12-03T10:54:31+00:00",
-          "source": "Diario La Calle",
-          "source_url": "https://lacalle.com.ar/",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
-          "source_image": ""
-        },
         {
           "title": "La Orquesta Municipal Celia Tomasa Torrá ofrecerá su concierto de fin de año - lacalle.com.ar",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEpsTUZIOTVlNEw3bEpRYURZbkVSUEJBak1xZjM3S1hXcmg4bFlOU09JakJDVHg0M2o3N2lDS09TYUJYUm5CSU5kTFl5Q1lKTC1icUtaeEdORGpUQVFObHdUYW40QVdJajhhbU9WcE5DSkRHQUFZb1lkU092Rlk2XzQyOF9fcURIMmpXWlBWdmd0RXJuYnRrNmIzU2k3Ni1oSnc?oc=5",
@@ -42,6 +31,17 @@
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
           "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
           "source_image": ""
+        },
+        {
+          "title": "Centros de Salud municipales realizaron actividades de concientización durante el Mes sin Alcohol - lacalle.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbks3Tkc0UnJ4QktkX2NjUmJZQmZ0ZXZvVUNla0s3d0R3OTVGSHd1Z0V2TUxKWno2MFRxUGVUNDJ0TmxZQjVNQlJoT0lYZlhybkZoQ1pLVHRpV1ptQWdrS2xfZjJ5WXBTWTVVVDhPVlVPcEoxS2pUZW1Wc3d4MWRtTWdoaUZWdlZIVTExcEg2TVUxNnFuNHFzU3RQRzZ0QVpDX2tial9XZ0piaW1YWjlpaDVuNzJpZTNUMXIzZTJ3?oc=5",
+          "summary": "Centros de Salud municipales realizaron actividades de concientización durante el Mes sin Alcohol lacalle.com.ar",
+          "published": "2026-12-10T15:43:06+00:00",
+          "source": "Diario La Calle",
+          "source_url": "https://lacalle.com.ar/",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
+          "source_image": ""
         }
       ]
     },
@@ -53,10 +53,10 @@
       "homepage": "https://www.lapiramide.net/",
       "items": [
         {
-          "title": "Gallay participó de la recepción al Nuncio Apostólico en Concepción del Uruguay",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS29tak0zbFREbVBvMDBDcUY4SEZwN0YwYVpHUkhRWENLWnBxVExNZURZV1FnSGlHb3QzVDJEZ2VzcnNqQXZRSW1qSDNZWnFpVGRSSVFkZlRaSXRkdEtGekF4eHBZb1FqVVNxbDA3emRyMnB0Rlp1SEhkTTFtREZBY2pfeXhmMXJKXzRuNF9fNTFaaVpicHVLb202aHBoVW5IbFFkYTYtaFhhNEk0WFZzWFlMWnRDOUt3RWhURFcwMUtWLU8xT21UbXJucml1UdIB0wFBVV95cUxPNEpPbG81d3Z6cGNJNDhDLTNST0dmOFFwN0xxZHM4ZzFfOFpyUHhFSTZoZ01ma0RyazhmclRxTWVEaXl2dUtBblh1RVIwN25paVphRjhVanA5OTU2RFRKSDBxVlRHek1BZ2hJNkozbVB3enNib1M2aEM4dkJ1Q1NUZnlwRExfMXV4cVVVejk4WndEX1pQN2dhSG9Ia3diaUJJNG8yeHFFdXNYX3hzMVgtdGY4cmRibWk1YzhjbVdWRU5uWGxjS0QwUHZrX0lUMnVUdWdJ?oc=5",
-          "summary": "Gallay participó de la recepción al Nuncio Apostólico en Concepción del Uruguay La Pirámide",
-          "published": "2026-12-09T14:58:17+00:00",
+          "title": "Cesó la alerta por tormentas en Entre Ríos y anticipan temperaturas de hasta 33 grados",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM1dSWGxNdGZDLW9YWWVVQktXNk9CWmFSbHh3SExEYjJQQlBkLWZxQWwtX0lsYk4xdEt0UmNicWhfbzVHMjZVUnpKWDYzY05rTzV2LTNLV3lMWUNzUS1BT0JKZDJId09qTWhXeTI5MlUyaW1PRXByVGEwLXBzZjFKUXVvUDdJZkxiaEg0ZkhLVlB1UVZTdlVJSUJuUVFZRzA5aGY0Mkp4dkpNTmdpMzB0NmtZTUQ4c29QR2txZW42X3Bha1ZHN0F6Zjlqb3RpVVJzajhwWjVBWdIB3AFBVV95cUxObXdyc0JvSElTWVdVT3ZoaVFpOWFSNnZHOWNqcGRsQ3JwQ0drQjJEbnVxckd4VkxIeGdpek1fMEdscDREMms2WWU0d1VYQUI5SUItY1QxOFFaQnRZRGtzQXR6VS1ZbU9MOE1ZQVdiY29aRlRENlZLMmVqSkVmcXN3X1Eyb0FGT25CdWxIYlFGdUNic0ZKbFlCS1doaUFPZnRuX2xuWGtDWi0tUkZpVElxajhxRFlHNVZXSHdCQjZYcU44SHEzUjVuYlcwaGp4S0pqbEVOTzU2QUJPbldX?oc=5",
+          "summary": "Cesó la alerta por tormentas en Entre Ríos y anticipan temperaturas de hasta 33 grados La Pirámide",
+          "published": "2026-12-10T12:58:39+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -64,10 +64,10 @@
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         },
         {
-          "title": "Aprehendieron a un hombre cuando intentaba robar cables del alumbrado público",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa190STMycFdVZnBZMFZ1T2ppb19KMmNIR3BZR21NRkxuNXIxc1I4SnhOWEtHWGNYMjdFVE1pUDhJV1RDaDdWLUprYy1GYmxpOERLdmZfdFhxZ2xvNVV3SHFnSHBFWE42ZTYyclltaFpwd1c4cjRoTGRsZTZuNDI3TF9JTVlhVjhoRVVCcjQ1c0pMVk03QnFRdHlDa1FKX2lYOVBIcnAtbGdYOWxjWWhxR09kM1otY2hQNTRQNHo2cjItN3R2S2lqOWk1d9IB0AFBVV95cUxPSWtRNHNPSTQzeUdQYlpYc3RtZUh2Y2RiMnY0MThlVGlOZ0ZwRkwyT3hqOXpBZVBuRk9wczZsNVNEWm92S0dwQ0hVSndta1pleXk3Qmg1aHd4emRtQVRzR0dfM1hodWJ5NXp5Zkc3aUV0LXVnNFM5Qm1fSEszdXJubnA3NTJ2LUtrMDlieEtla2dnSG01Sk53d2ZpVVdWNU5FVXZFSy0xY0gwZ3FiT0NzWkItTDZRbGYxMHVQU2hnbTBPaW4zdFNfNjU2MkpYOFBE?oc=5",
-          "summary": "Aprehendieron a un hombre cuando intentaba robar cables del alumbrado público La Pirámide",
-          "published": "2026-12-09T14:58:13+00:00",
+          "title": "Proponen un taller de autoconocimiento, bienestar y estilo personal en Concepción del Uruguay",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUUxoYllqS1FNaFRQMVlrcENmMGZHYi1iZ2JWTmNnOGc0RF9aT1dtZm82dldtY0hBc1RzcGVNRkpmMXdaRUJTVVYwcEU5emxNUnppeUZFTnM0N2VRWTJNaTJFZzhaUENkcDQzMHA4SjhGbnpYN1dveGluQ1BKRl9XTWRQbTFSSlN6WEs3RTEzaXlGR3JrQW9SMlRCc2pEX0F3OHBxYUgyWm1uX3gxVTQwejFYa0NyazdoNzZJd3NMUU5sdHA5VUd4cGFBaDhnV3hIb215NDRsOFF0Vk91M1hR0gHkAUFVX3lxTE9MazRhckdnWlI0X05FOW15SnV1ZWMwUEdqaXB0aWJXd01JemFwNlpSZFAweWw5Q2lXMzd3RWlwVnp6VEdYU2RVTTNMT3hRTmVlVk5jZ2cyVzUwWUhmbEFYZ1FlTFBxaXNHWmpTSXdPVm00QVhzNXM0b2tqcXNaeWtqLUg4eHN1aTk0LXNUV2QzNGRrTHBNNVp1Y0NVblhuUW96cE9iOEtqN3E1b2hBRTRSQVFyU3lnTDFkdy1Cd3MySzFia2haUk5TazNwTjlVOTFfZ0VwM2lIOW40amppdGJlY1JmWg?oc=5",
+          "summary": "Proponen un taller de autoconocimiento, bienestar y estilo personal en Concepción del Uruguay La Pirámide",
+          "published": "2026-12-09T01:30:18+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -95,10 +95,10 @@
       "homepage": "https://www.r2820.com/",
       "items": [
         {
-          "title": "Robaron en dos centros de salud municipales",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYV9IS0NHNEVpM2toRzBUdHYyRXJMT29XSng1eHJUdEdfajZpd005ZzIxbnpsdExkTGp4NE9rZFV5X0hZdU4wdUo1dElVYzJrZXZLdG5Zajd2WTkyZVA1SlNqZFowQ2Fvak03YVY1WGF0bHBhWV9HbzZYVndRNmFpR0pYby1CeGVSOVlCeEFMRUwtQTVtQng40gGcAUFVX3lxTE5Ya25xRlZlWXJUUWFXUWdYMnk5RW1OWGpuYXJHa0xrYWswNnh2clNVcTdUVkF2OVM1cE1tMGU1MmV0aDVXWmU3VnNhNWVxYUtGWEJyM3NNeVFLalY3cHFRSGU3cV8yQXlxVENxamJOWnh1QXFVUGN3b3ZfQ2dObmd3SjRzSVZKODBfLTQ4bExmVjhRNzBSTEVxNFNubg?oc=5",
-          "summary": "Robaron en dos centros de salud municipales R2820",
-          "published": "2026-12-09T17:08:11+00:00",
+          "title": "Se formó una tromba marina sobre el río Paraná",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQXdkU2JYc29zZUVYbWF4c1dTeTAyczViZ0xJUnR0dHMtd0VlR0dZUVBuSzV2ZEpESEVIRmtRM08tOC12c3BRX2Z2SUNtZDJPQWFFMGlhM0lWb0tCVDktQ2RrUzBfT0Jvd2taQ1pWLTk3c25wY3BDRUh3bVh5Y2dpQ2lyLXl5S2JWUV8xWXg0QzRQVjU0Zll6SDliMNIBoAFBVV95cUxOMFBVWGRJSi1WOUdXYjdIOHlsNkdOVUZsS1JKLTB1cmhGY3JmRjlqVGNadVZLWVlvSmV0ZGF2R0tCQUlWWmcxRHU1VXl4dFdpck5OQ295U2NVYU9Bd3pjVE5PSHlFYXptYzlKR2V2d1YyWHNFNnlwX2Z5eEJnX2U3Umw3ckpUOTlRWUFxcjBKMVF6UzJFNjRxUmh1Sk5DVVBW?oc=5",
+          "summary": "Se formó una tromba marina sobre el río Paraná R2820",
+          "published": "2026-12-10T03:23:21+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -106,10 +106,10 @@
           "source_image": "https://www.r2820.com/images/custom/logo-social.jpg?_v=v3-45"
         },
         {
-          "title": "Pescadores de Gualeguaychú se llevaron una sorpresa: avistaron un yacaré negro en Costa Uruguay Sur",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWHg3MHZqQ1RtQlNiTHNDSEhjaU9Kd01TTE5zRmlEdmJIcGxpWGZkOEtFS1lRUVVHNnJ1U3E1eFVCRzJ5MWs4YXFlYy0yMFFoY3NlUkdLb0tWcnlvTGlmclE4ZjY1N0NNV1J0RkI1QjlhdHdtd0NtdnY2eGU2a2F5ZE9xNmY0Z3Z5Vk1uOGg1OGZvdVNEQTVybXZ5d2dwWGhzbUlheUpCWjRGWFpCbVlRcTJnTU95a2JEa3ZtbXk2a3FpUjdhQ2dXWlI2bng2LWJWWEdjYm1fSGZpbFh6R3h3RdIB5gFBVV95cUxOSzV4bGt1NmZnVVFKZTZZNGdrY05Uazg1QnJvU3ROZUdTdk5MLW51MnVmSlRya0FpTE9sS1ByQnZhM1VxVjA4QWlpcVBkamFRNzZoczN3UzZCTHBvVlJNbkFweGlLY3FTWVVNVTE4YnF5SlFTWm0xaEpfUmhDVnZyN1M1Zk5PdmgyUDJFTW5Id09KRk8tZTg5dlBHMEY0ZlFabXlKYl9JTDVZczJEcEN0dHpGckNyR2pWZzd3clBLTlI1eE43bnl0dFJ1MTVQakxrRDBNQXZjZ3RMX1R1eUswZzM1QjJLZw?oc=5",
-          "summary": "Pescadores de Gualeguaychú se llevaron una sorpresa: avistaron un yacaré negro en Costa Uruguay Sur R2820",
-          "published": "2026-12-09T04:57:07+00:00",
+          "title": "Robaron en dos centros de salud municipales",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYV9IS0NHNEVpM2toRzBUdHYyRXJMT29XSng1eHJUdEdfajZpd005ZzIxbnpsdExkTGp4NE9rZFV5X0hZdU4wdUo1dElVYzJrZXZLdG5Zajd2WTkyZVA1SlNqZFowQ2Fvak03YVY1WGF0bHBhWV9HbzZYVndRNmFpR0pYby1CeGVSOVlCeEFMRUwtQTVtQng40gGcAUFVX3lxTE5Ya25xRlZlWXJUUWFXUWdYMnk5RW1OWGpuYXJHa0xrYWswNnh2clNVcTdUVkF2OVM1cE1tMGU1MmV0aDVXWmU3VnNhNWVxYUtGWEJyM3NNeVFLalY3cHFRSGU3cV8yQXlxVENxamJOWnh1QXFVUGN3b3ZfQ2dObmd3SjRzSVZKODBfLTQ4bExmVjhRNzBSTEVxNFNubg?oc=5",
+          "summary": "Robaron en dos centros de salud municipales R2820",
+          "published": "2026-12-09T17:08:11+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -126,10 +126,10 @@
       "homepage": "https://www.elonce.com/",
       "items": [
         {
-          "title": "Buscan a una adolescente de 16 años desaparecida en Paraná - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWDFNVDNlM1Q0UXZucE1TbkI5Q0tCUE9wTG9YcXByN240SkpNM2JLd0F0S3pfSXA1NkpVU3NyTTBmbjBiWlE5bGlQX21vVWFBdWdqUi1LMXpOV29pczRuSzJKYUdsdDBBdGw3aGNGbGdrT0JCQ3h0TTE2VVo2WHdaLUduOTJqejctNE53VVNjYzFjRmRVY0VtaWZOQUdCMnk1TUHSAZ4BQVVfeXFMUGd3WGJLeEs2NHdhOXQ0QTNiWXN6NVJ5WDNldjd2LVBVeTlVYkF1d3cwSGkxc0NrMUVhUk54cTRyTzUtQnFrZGJ5ZTZIemlUZVBRN1NQN3FoQVBZS1o5aEtTT3p6X0RQbnVaRy16MjRTQzhjdEFjZmZScmFDSmpYM3VvQUl4bWlIeUtMZzhpaElYaWM4eVByM2UtRDRaanc?oc=5",
-          "summary": "Buscan a una adolescente de 16 años desaparecida en Paraná Elonce.com",
-          "published": "2026-12-09T13:47:12+00:00",
+          "title": "Feria de Plaza España: emprendedores ofrecen una variedad de regalos para Navidad en Paraná - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHdaaTVENFVMZnQyWE1yNDJlTEV1ZkNHczdaY0xIc3BZT29HT0xFMU1uQnQ3VkQtNFdGZ2NCYWtBLVlKMEM0TGxySmUwOGc5VU81cmdMM1Y3QnJYWHBwT2dvMXU1VVVzUjRIS1NWbnpIR0x6czRZQS1IOTA0VUV5eS02RHFmaW5pckpDLUtCa2HSAXxBVV95cUxNb1o5bFdGQ0o2akpfOFFxRUF3cnFfOTZGa2prYXFCOXFsdDJ1eUllY1dfY1JRUFFtOFFoYVVXOTUxUG5QR05MdldDeFFvU28yODVWQzZsT1RQLXl4aFZTWkI0MlNKaHZEWlU4cDR4SzJJUDlEUFN5Y2pVWEdx?oc=5",
+          "summary": "Feria de Plaza España: emprendedores ofrecen una variedad de regalos para Navidad en Paraná Elonce.com",
+          "published": "2026-12-10T23:30:57+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -137,10 +137,10 @@
           "source_image": "https://www.elonce.com/galeria/sitio/marca-de-agua4-jpg.jpg"
         },
         {
-          "title": "La Cocina del Once: tres recetas para preparar un menú completo para las fiestas - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjhnYUhzUmhoaDNfX0JfWjN1akE0NXktNkE2anFnejhDZy0takVFbXI1bFBiVjhDN2s0QVA3UzVUM2lGNnlIMHZaMFVMRXJPY3h6RTBJeWRKNUVpWE05SU5iYTFyQTZzTkFqSnRtelFGRVZVU19oci1QbWFVTmNwdWZyZWN5SjZBM3l5NjhNUGFOa0hNLWRIWEFLSkYxM3NSUFNzbU90UzNuQnNRSjRyT243TngzdVU5LXdFT3V6UmpMT2fSAa8BQVVfeXFMUExQRURfenhFa0ZtczkwbmxSWkRhcktUU2E5XzJMdFprRTdYWG5EdWtldFZYWUFBX3JtUEhoSm1uOU9GMV9EUXRqbm5KSW5JR3FHd0VkLXZ1MmNmRHVScFplT19NY2ljWTU2NWg4Y0hKLUFsLUJWV2tUUFc4U3NkUXpyOUF2alFzU25kZVFyOUdpdWhhdHFTWG1oMzZNcXA2dzBaY0VuTEdTWExIajNETQ?oc=5",
-          "summary": "La Cocina del Once: tres recetas para preparar un menú completo para las fiestas Elonce.com",
-          "published": "2026-12-09T17:55:00+00:00",
+          "title": "Pirotecnia sonora: realizarán dos jornadas de concientización y armarán un árbol azul - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM2pjVDJWOV9ROFhJSHkwV1NrQUkzbnFDdUc1ZUtmQUtEVWo1cmF4bmtINlp2MC0zQXA2cjNxVURyUkhlZ3E0NTF2S2FBSmJJbWd6cGVRaDhRcUVueHV2VmM1dWpOUlA1eHk0cXkySUJaSi1qbGZqaUtvemxYMVU0RTVtZ3o0dUI5ekJSeFRjT3N0YnVHcFdnNXplUkdrZFpBUnFTLUp1bk5CSjNXWVdpeTVIbEwzQU5FZDFuQWhzemZRek8xQzJwODZn0gG2AUFVX3lxTE9xZlcxQ2RwNlRCY0RsUFBnakNzQnBnQy1xZFhsdlFMQkRWc2lfcjd1dDdnMkE4Yks5SEdMejAwTUgza2dfTThQOTBTMGxOV3p1WXJodTFGUHhHRG1rU05jR1NjcnhWWDIxTzRySlJCa05iN1B2a1MyVlIzVTU0U2E1NDNPZVhpVjBGekIwQkRDaHU2enhfSVRKb2hOTGs0d1FCRWVWdFEtQVdGeTNYOGZ1X2cydlJB?oc=5",
+          "summary": "Pirotecnia sonora: realizarán dos jornadas de concientización y armarán un árbol azul Elonce.com",
+          "published": "2026-12-10T22:11:07+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -157,10 +157,10 @@
       "homepage": "https://www.pagina12.com.ar/",
       "items": [
         {
-          "title": "Descalificación e insultos a Salvia - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPemdFMWNZVTNSUUlYT2hPT1MzYXB1cTYtODN5RnM3SGYydVg2VTBNb2g5MlN3RWFVYUdIeTUxb2lycEZERGo5LXRWTmtocmtVVnoxNjlSdzdFLUNZRWdXWDAzeEMxc2xPNFBZWXo2ZS1IMGxIZy1LeFM1ZVF1Qkh5aw?oc=5",
-          "summary": "Descalificación e insultos a Salvia Página|12",
-          "published": "2026-12-08T23:53:52+00:00",
+          "title": "Gorros con mensajes contra las mujeres: la Federación suspendió a integrantes del cuerpo técnico - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbzRqSjROTC15V1JtNm01R3hZZTlMcTNCWF9nQ18taUg4SFpvajR5ZkVSWEluZVJhZEItcnc4NWp3aWZkY1UxWHIzZ3JXTjBMSzZaejgybS1KVi00bk5wV0FNbzl1dFc0azhRSWEzY3JRV09pbnd5YXNWY3EzVUxHR3N3Yzk5QmYwN1pXR1FydERwam42MncyUWFiSW04Y3dSRmJNMUtkeWxFb3FocEhRQUpjT3lEQzM0NjFWZWU5d1R3THE4TkkyYlNuNTlKMG9S?oc=5",
+          "summary": "Gorros con mensajes contra las mujeres: la Federación suspendió a integrantes del cuerpo técnico Página|12",
+          "published": "2026-12-09T03:14:59+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -168,10 +168,10 @@
           "source_image": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200"
         },
         {
-          "title": "Vacaciones más caras: Milei dolarizó la tasa aeroportuaria para vuelos de cabotaje - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU0JKVjlPUWpDaDF1VmRDMWVCQ2FJRHRkaTN2QVR2TmpSUEplSDhzd2NOZWlkRE1OX3phN0ZZTFZZTk9RZ0RXVlNDSURIcmNtb3VmMFBPbWdrdW94TnhzYWJ6WlJ0TnNvWTFVNzh4cDdNMi1MVzdDNENZbEdTZGcyS1ZYb1RQT3draTA4Ym56MGZMaVhSTVE4dWJQTktuc0xhck1wLUxPZGUwdlY1QXBJM3I0ajZ6UlM2MG1WWWhn?oc=5",
-          "summary": "Vacaciones más caras: Milei dolarizó la tasa aeroportuaria para vuelos de cabotaje Página|12",
-          "published": "2026-12-09T16:27:12+00:00",
+          "title": "Cuando los datos incomodan al poder - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQmRKcTdYT1h3YmU2MFZZRk12aU5ta3pLOEpGaW1hUjlINTdlT1ozYUlJZFduQUwwM2g0c1lORFNCRmMzUkpCUDIzSlZOcy16cUQyRUczX21ndUNwT2pObk1tRE02WnhULWpFNG5KekU3WU1DRTliVU1id2QyelBDNw?oc=5",
+          "summary": "Cuando los datos incomodan al poder Página|12",
+          "published": "2026-12-09T23:50:21+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
