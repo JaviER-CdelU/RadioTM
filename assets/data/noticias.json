@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:47:32.364869+00:00",
+  "updated_at": "2026-12-16T08:03:05.240806+00:00",
   "status": "partial",
   "description": "Titulares y enlaces; el contenido completo permanece en el medio original.",
   "groups": [
@@ -10,6 +10,17 @@
       "type": "Web",
       "homepage": "https://lacalle.com.ar/",
       "items": [
+        {
+          "title": "DIARIO LA CALLE | El Diario de Concepción del Uruguay - lacalle.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1YZTVnN184M1lOZmp0YlI5c2JYLVNJRDBtbXNXa00tRkRmcWpWS3Q5NUY1N3J5cjlDaEdj?oc=5",
+          "summary": "DIARIO LA CALLE | El Diario de Concepción del Uruguay lacalle.com.ar",
+          "published": "2018-10-23T21:03:39+00:00",
+          "source": "Diario La Calle",
+          "source_url": "https://lacalle.com.ar/",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
+          "source_image": ""
+        },
         {
           "title": "El programa “¿Dónde estás hoy?” relevó a 783 estudiantes de Concepción del Uruguay - lacalle.com.ar",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2J5dlhGclBHbW1hY2ZyRmZsLVhLRkZVMmh5Ni1vYkM4X2tWTjN3dEt5aXp1RE1Idkh1X3pOd2M5T2FKYjVKWGtqMU4zMS1LNzZDblR3clNqQWRmQVRMQUt2N1RyNXI1Z3dxOEFOWUFhYmV3dUFxSVBDbHZ4Z2hKa2ZLTURZemZaOUZadS05VUpGYUc2X3BRM0MtR25CaE5xNDNlcQ?oc=5",
@@ -26,17 +37,6 @@
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbks3Tkc0UnJ4QktkX2NjUmJZQmZ0ZXZvVUNla0s3d0R3OTVGSHd1Z0V2TUxKWno2MFRxUGVUNDJ0TmxZQjVNQlJoT0lYZlhybkZoQ1pLVHRpV1ptQWdrS2xfZjJ5WXBTWTVVVDhPVlVPcEoxS2pUZW1Wc3d4MWRtTWdoaUZWdlZIVTExcEg2TVUxNnFuNHFzU3RQRzZ0QVpDX2tial9XZ0piaW1YWjlpaDVuNzJpZTNUMXIzZTJ3?oc=5",
           "summary": "Centros de Salud municipales realizaron actividades de concientización durante el Mes sin Alcohol lacalle.com.ar",
           "published": "2026-12-10T15:43:06+00:00",
-          "source": "Diario La Calle",
-          "source_url": "https://lacalle.com.ar/",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
-          "source_image": ""
-        },
-        {
-          "title": "Se realizará la segunda Peña de Salud Mental “Encontrarnos” en Villa Las Lomas Norte - lacalle.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEFRYktqRWp4WllYVjhDSTlGMkRaZ3E2Wk9pdGtUR1BUOHlPY1VBaFppZzBRcXV5YkMwcExwN1lzdDRIMlJXRHV3NXpNOTR6eE1YeDl3SERnWjhJazh1TlpxTXZ6QkljaGRDODZYYldfUmo4ZHNCd0puSGJ1XzJjaV9HMjZmZC03b2JmenBJaWdGdXlDeW1yR1VIS3duZnVwR3A2WkJNeERLQQ?oc=5",
-          "summary": "Se realizará la segunda Peña de Salud Mental “Encontrarnos” en Villa Las Lomas Norte lacalle.com.ar",
-          "published": "2026-12-12T22:29:18+00:00",
           "source": "Diario La Calle",
           "source_url": "https://lacalle.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -64,10 +64,10 @@
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         },
         {
-          "title": "Trabajadores de Granja Tres Arroyos reclamaron respuestas urgentes en el Concejo Deliberante: “No podemos esperar hasta marzo de 2028”",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbEFvekhITjA3Y1J5YlhxZkZ6b0VzMUZiVFRZd0piblVvZjVYVTktSGpLeVpfT1RkNXZiSUI4UFBuNDNqUDJEcUdweUZjNmt3M1hkUEJTbjBhU18zSlFOa2phZ1RrUjBGVUxuQ3JCSjdkNlRWZDI5d0RMMGZrX3NVZ0FrSXNGZW1PejFuUFEyV3djVlRqS21BNXJ5RlIyZV9zLUdPMWMzbVJ0elBUaDZMNjN5T3VHck9Ham9yNlgtQ25MX0JBUHVMbzhMeUxtSjZycjlNNlFYTllILUJaNnIzUGlLVDF2eFFhUi1TS2xnMnBXVmFCdTRDMkJpQzFOR1NkdGdXVGg5cm9rZUFlVXBIWTJiONIBmAJBVV95cUxNeHJ6SVRReHR4d0RNSEQwVlZkNHNEa1lsaWVKNjlrVFdldEN1YlR6OC1LZXREV1pGY3ppVDNiWk9mRlJGeU1kSE9BMDNoUXBjMi1DRjRTSjduUEJ3dldkN1ZTVHlQUUlncE5zYUZJdVpJTG5fY1lhRG9RaHdaWkl2YURmeHdRWkRFVXRJSk9maWxzMVZsdW01bDRybTNfTktpeXI2cGRTVkVjeTlVcFVlNmFqVTZFQmtkVVRSQTNxSkRueFBiY1lDYUxlUDRXYnZ2Ymllek13ZnhLcGVvUVJLUldCQms0X2RKMUNkRl9CRlk2d2trTWZlVzZrRjM1aVNUcTZrSGVibDV1NGw4c3JfNE9tdnJnN0tl?oc=5",
-          "summary": "Trabajadores de Granja Tres Arroyos reclamaron respuestas urgentes en el Concejo Deliberante: “No podemos esperar hasta marzo de 2028” La Pirámide",
-          "published": "2026-12-14T22:05:13+00:00",
+          "title": "Gonzalo Baiz: “Concepción del Uruguay necesita un gobierno de transición”",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUpjZGRqa2dLUnI2VGVHUU9Ya2htclpKRUo3eTJ3djZiRG9BTGt0YmZRcDlkSy1QQ2JGRnJWakhiR3JQVHNxdXlEdW05QjljWFZVb0NwQklaZzMwdGNRQnJGbzZudmZwVVhvZi1WNHRDZVJieHJNT0FYQTdja0d5OTVjRHc3ZFRhVTBpeVRDS2dxY0lKem9wdmxIUUYzRjF5amxlRk8ydFUxVXM4NWg0QmNnNmFNQnR1UDN4LWV4S2s2d9IBxwFBVV95cUxQVTZzTGpjcmRwVE16OE41bURhMUR5Uy0ycUtfazBfbHh4U2JCMl9maTNkYlZwYTM2OGJ2ZGZqYi1UVjRkNXh2WDUyUXR2cTZRTnp4eWJYbnFRSEZzN19lbGhoTXpGQ2Y0NTNuLWhGVWxJZU9RQXJJZDQ4d1pWNWFzUGFsTkZMbWQ4bVk3TmxLYWptVUI2NFY1WVcxM1pNR3gtenJhUFZkanlkVGt0RG1ERTF4OG5VOHZicW4wU3hqcTcxQkk2eWRv?oc=5",
+          "summary": "Gonzalo Baiz: “Concepción del Uruguay necesita un gobierno de transición” La Pirámide",
+          "published": "2026-12-15T16:33:08+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -75,10 +75,10 @@
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         },
         {
-          "title": "Solicitaron la creación de una UTI pediátrica para el Hospital Urquiza",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd0F3WlFDeFRuZ1ljUW5qYnFHY0U0ZU9IWlFFZ2FRT1NYOEpUV0VFREZqcWZuY0x5ZTFzNVVpd2Z2dWFyT216Nzd0czFqVlRxcldTX3BGS1pwaDdsVGpzeEdUZVlzMUY4dm5Rb1RWQ2luRFFGcm8yMjdoZXBJcjY4TDc1VHEyR041MVJBSzlEY3o0YWRDU1V1S3YtZlVlX3htc0dnR3FFNlAxRkNydmk3TTNtcGNBMWVwNlhqaWNpVWZsQdIBxwFBVV95cUxOaGNycXpkXzRaTzdCT0tGaHNkRzRNWU16WWJkaDFtcVJMWEhuNUdwQUtkY2wxS0ZNSG8xQUJjdzBXM1RMQ0ZqRndZaG1tMXZxb0FsYmFGS1Y2azZYeldveEpsN05YS3RXd29zRUV0cnkwWkpES01tRUZETWVwc2tXSTF5WGNUb0ZYUXhHMXFYS0pwOWd5LTlyUDVlc1dqc3poTDNFS0dLNFlacEVLM29yTGFCZ0JyOVRQMXRnR1QtclQzeC1HbWMw?oc=5",
-          "summary": "Solicitaron la creación de una UTI pediátrica para el Hospital Urquiza La Pirámide",
-          "published": "2026-12-14T16:30:49+00:00",
+          "title": "Sra.Maria Esther Dominguez vda de Cabrera Q.E.P.D.",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMEg3RVVtT2F5S0Y5NEVwVkY4S0JzbkM2NG52aUVGY0tPWmtwc0dGbGRsUnozTENrVHNGTHNIOThRci1jSlR2bDNsZl83TFVyVmo5TVo0aFRKR1gxeGx2R1JYeERYMUZqWDZyLVE5emJQN2p1cWMzX3ZZb3lRaWoxNU9HU1VMdmo1NkFsUnBlc3plbzFpam9Kb3NDRldIUkUt0gGmAUFVX3lxTFAtNDI0S1VDWHFyUzVGdmtLYV96eF9kTl9oc3RCUUNXNXgtTGJOS2M0Vl9DajdzYzN2MGs5eHF1Vk1ib3paVzY0eGFXY184dk51eU5FY0tNMVU3RkZoRFpiempBLTl2RlVILTVad3VlZm93ekxhMWlNYVV6Rm5GZnJaV2cyRGVRR2FxUXYzU2d0UzQxbmJ4TEFqS25GYVZFRHotb3JudlE?oc=5",
+          "summary": "Sra.Maria Esther Dominguez vda de Cabrera Q.E.P.D. La Pirámide",
+          "published": "2026-12-15T23:53:51+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -95,10 +95,10 @@
       "homepage": "https://www.r2820.com/",
       "items": [
         {
-          "title": "Evadió un control en contramano, tiró la moto y lo agarraron con marihuana en Costanera",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMDhoZnRmSU1OcWxrVzF2MDNfX1IyUDllTDNvMzdTWG1mMlVodmQ5RFlmalYybFhzT1F0d0J6ZmljdjFGejRLVVV2Y3dLY0ZXOUNLNHVJclhBVlF0OFdHel9CelJYdGxPTWJ5VTZya2xkSm5yZk5DazRnODlkVldBZ0pwQ1V0b0FDMEhmTndNMmJNVEFnRWQ3ekNYcFV5M1pLRWVCN1RtekRYa3pHaG05SllTakRBUlRzQzEtdzdoTkUzcmx4Xy1TcXpHY3lrNEhE0gHWAUFVX3lxTE9FRVAtdFVpMnFiYjdZcElZRkl1eUtiYkR3WXV1Vmg5VDZtZkN1dVB0aWY0ZVhIOXRPZ2dSTFBTWlJ2UW1yQXY1elVERnNadTYxUU40dVNDT3pqekVpeVl3Z1VkUEN5bF9NR0prektTOXdHU0l4dEoyNGRKRC1tY2h0aWxYeEJqc2oyYzJ5Q0ktOU0xU0ozenZYUjgtaFlhTUJOT29rVDB4aC1JNnhMbjBRd21UQ01KNElBUnRwamR0c1I2V1VyZEZDMmh1VXo1SElCTzJVSHc?oc=5",
-          "summary": "Evadió un control en contramano, tiró la moto y lo agarraron con marihuana en Costanera R2820",
-          "published": "2026-12-13T14:42:07+00:00",
+          "title": "Diego Sánchez es el nuevo Responsable Sindical del Partido Comunista de Entre Ríos",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ0Mza1A4OXpQY0M3RjBxRDZXeUtXYmVSenMyZ3g1MlNHcjdCa3EzbF8wLVRTNGVvLXIzUUs2T3pGbzI1eUlhUDV1R0VjcHFfcF9lR0pRSXlBOXVpMVA2c1dSUmlPNkVEeUxtdTIzVkRRTERocy1YNVlURnBFakhDQUhHenJwbTBrTzV0YjA4RUFVeDFRR3ZIV1dzamU1c2NwQ3BTbmRaZjN5aW5Dc2VEd3NqZnZuLW02WkJvZVd4ZnVHQmFwZnhmdUpVY9IB0AFBVV95cUxQS05aU0luc05QU1hVUTZoaDlZZjNnODc2R3R4ejNZZHJCSGo5S3NFOFZpWEdjNWszb2lIcmhtczFhNTh0R2RQN1l5N2duNGZ5aU5xVEZ3UUdyaWROMWUxYWoyNHA4c2k3V0MwOHl4dWxXakRIOU10eHFtWFhMd1Faa29kZ2xnQ3F1Tk03YnpwZDNLekI2X19jNDhSWlZzMUgxanQzSlk5bjQ1dXFWakZRYUVCZ2gwS1JfWElVc1MteHFiOWV0ekIxdlQ5UFBzUWhQ?oc=5",
+          "summary": "Diego Sánchez es el nuevo Responsable Sindical del Partido Comunista de Entre Ríos R2820",
+          "published": "2026-12-15T13:24:29+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -106,10 +106,10 @@
           "source_image": "https://www.r2820.com/images/custom/logo-social.jpg?_v=v3-45"
         },
         {
-          "title": "Detuvieron a una mujer acusada de apuñalar a su pareja",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSm4tVzVTay1xSmtMV2hRRFg5aE1CWnBPSHd1MnFhd0ZKZ0ZFOHVFTDFjVmpueUlETmNCNFBuUGlZRGozWV9xUnVmODZMYzZkQ3hfZzhENWtmQ25LSFVrVDR3dnB2eG9PMTVSVTlEUHNFMThHNnJuUDVwcVpOeER1bUxrWEp4cGNGMVdDcnJ6OUE2bVdlTnJTTktzeUEtc2R2V3U3RUlB0gGrAUFVX3lxTE9jRkxaUnl1Uk9na3NLMVZJMVh4MWo3UlQ1bmVxeGxWLVhZZ0luZDlrNXVvMEVRTlNVYXNsa2ljRl9pdUhvZEtNVkZXSlRHZnJBREl5bEtMVTRIRjhjeGJvVXBickR5SmU5My1pSDFXa0dEQVc2SGwxNFdvM3dpLWNfN2dVcURadlg0a0xqcERPVWVDQW95YjcwaWc4UGRzOERxdVRDWWZRRWY5aw?oc=5",
-          "summary": "Detuvieron a una mujer acusada de apuñalar a su pareja R2820",
-          "published": "2026-12-13T14:24:16+00:00",
+          "title": "Archivan denuncia por supuestos \"favores\" a Urribarri en el penal de El Potrero",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObVhnQTJxc2VoVUZ6SFktZG5xTC1NcF9zMGd1YzI5QUVxc0lhZGpPOEtVZHNMLWVZNlp4aGZiY0puS01FNnhEVTh3OXVoZHNZbnJNbVl2TEFMUXk3Tms5RUxKTGo5Mm1oUDNrdERQLUNfSk9kZFZwSnJpV3FfNEZ0dkZOLXM5MFJBU3JNMHRseXhVTHRqaTFzT1ViOWR1WkZfenFfZXVHb21tVUdnaEV5WDh5NHpmbHpqVU5kWHIxaTdQQTB10gHKAUFVX3lxTE5yb3Zia3kwUDJJdHJWRk1vSmY1VC1rQzdBemtOYS13VVl0azJzMy1LUTh0M2l3Mi1DX2Y0Um94VmlGTmRNUVVpWG95LWRYWXI2NjBzU2NQbXQ0MzhFMFkyZ3ZZeUl6bmVlQTAtRmdFQU82dVF2XzdDVWl0cTJoR0ExOVl3Q1l3MDExLThnYkV5bUNnNkN6a3VWVHpLR25weXFBX0pSYzhZaHpqNEpfeC12WHZzM1NMa2JoN0V3MHBrQTNLbW85aDlmT3c?oc=5",
+          "summary": "Archivan denuncia por supuestos \"favores\" a Urribarri en el penal de El Potrero R2820",
+          "published": "2026-12-15T14:08:57+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -126,10 +126,10 @@
       "homepage": "https://www.elonce.com/",
       "items": [
         {
-          "title": "El Concejo Deliberante de Paraná aprobó el Presupuesto y la Tributaria 2027 - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU2g2RnBCTkxINFFjUGd4XzVFMTEyZmlaR0ZyMzRJaWdXdTU5RzNLZUxNdHBUeE1kUmhkUDF0eEdfOElaLVVIaHlteUotcVBzUjlyNHZ4WUFUQU02N1dZMW5LLWRCNnlRU1YxamNfSHpjYWxJckJ4LUlTR2FJYXMwZXdDblk1emUzaU1aaG5fdUZOdWU3TGdrczdEOUFkRURlMGdDRW9ETFl0UW5uaFHSAaoBQVVfeXFMTVFQNHd1ajRoU0p3elotUENINDdBMUlHb05uRXhvQ0dXZmJlYXVqdlBlSG1qMTRhQlFTbEh3WkRZVE5GcnBZaW5QdWtDbEJBOXZTSjZpOXlaeW8yQ1Q5aHRqY3J5TUxidmZPVndnZkdrQlNxWmFFSmNGN2VlblJMWEpjNG4zR2w2OVFpMmJfallORjJzQy1uWlRHTzJxS2thdkdManpmM2VCX0E?oc=5",
-          "summary": "El Concejo Deliberante de Paraná aprobó el Presupuesto y la Tributaria 2027 Elonce.com",
-          "published": "2026-12-15T15:33:16+00:00",
+          "title": "Este sábado se acreditará el aguinaldo a estatales y jubilados entrerrianos - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObnkwOFhPQ0hFNWRkdmF0aGpMcm01aWhRdmVQd2RZLUQ5WmJrTFBzZEtCQzVBQ1NjRUh0NHRnWjhnZGhjeHRadDdmNFJDM3VJbmVwZHkzUUJHS2RtWkVUdGF0SThVLV9QR0F4TWw5eFBRX0ZaemI0Z2IwZTJyOERrSDUzQlZvZ0JjQVJFUnE2enJLOXlkenFLakhWb3VSWXRD0gGaAUFVX3lxTE5rUktXQWk5LTFXaGtQUjRlc1RpRGpsMThIUlpuemJWWEVoSDZ5MlhPOGZFWHkzNGtsaDZDN1d4RTFIMW5DeGhyb3ZkODVCR1FMWm0wMHdtd1MwV3B2TXhqODRONk92enN3YXJEazEtb1p0eXNGNnAxalE5QmhGNzFBalhCV3BYamR4bzdnSGFBWUt4dDBBaFpOV2c?oc=5",
+          "summary": "Este sábado se acreditará el aguinaldo a estatales y jubilados entrerrianos Elonce.com",
+          "published": "2026-12-15T11:24:19+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -137,10 +137,10 @@
           "source_image": "https://www.elonce.com/galeria/sitio/marca-de-agua4-jpg.jpg"
         },
         {
-          "title": "Colectan juguetes para regalar a los niños internados en el Hospital San Roque en Navidad - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSmdBak9mQ2dSc3ZiZ0lkd3RiMHluandxdE0wU1JmZ3ZxRndqQUJuUW4xXzlKX19oRHU2V1BLcHVZZXYyYXdzUFZQdEVwVXZTeEV1OTdDUFlieEJxYTlpVzNtT3pZbDRaQUdyeDJGSlpaRlNGekVlTDNuTWFDRGpuTzBaR3ZsVmJ6dlQzYzJ2XzVSY1BBaVBkSnl5VEU5elBZNnNwQTNfV3pWMk5jMTNPMXdkMFTSAaABQVVfeXFMT2N1Y2lUVVpYd0VMVlpxdHNJZUlxOXN1cEVrTmxBVGxpS2NxTlh0M0t1d1RtalR5WEhGMWFoV0c0WHBDZVRRc1RnbEplNk9ObmUwODlSWGVrazg1cUdTQUpicDVUYVVIVkFBaHlDampnSG9sMW5GRGFfQWJ6cWVZN09qMS1zZVplV0d1MGlQS3plTlBqSG5IZVl3N2hkdHRjVw?oc=5",
-          "summary": "Colectan juguetes para regalar a los niños internados en el Hospital San Roque en Navidad Elonce.com",
-          "published": "2026-12-15T14:44:52+00:00",
+          "title": "Convenio Colectivo de Trabajo: buscan unificar la jornada laboral y ampliar las licencias de los estatales - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZjFLRkUxQ0E0VlJOcUNSdnpUcktOVXl2d05xUGR4TldFWVFKTW9aNXNsb0dfNklWY1h2MmplNmticThQYUZIdjg3S0lRX2pZbk9HQTNmM083Wm4tRWl0bVVRYjFjbkNsWEpnTzdUX19EZGF5c0IzOTNfUmFoRV9NbXNzS0NrREFrVDZ0d1o2NkxtdVVLYmM5cXVKOEd0bFRTeWgwVkZucXVzLXdhSGpkWE5XcldrMUw3RWRWOWRXS09IVHE5Qk9OY2Z0OXhTRTBmZjVCVktB0gHPAUFVX3lxTE80U0dfZHRQRXpPcGl0Y0JWallTb2hyR2lYOG1EN01rSHB5N2dQaDUxb2xZUzdfemhWOG1uX1pMNGRLakVyRmUxenpFUkRFT0pwaC10MGVrR3AtVkRWbDc3aHpsWVFQNmU1UHBxc21kQVJQNklzSGNERW56bE9fQkhLRkdXN1JnRVVLbUpRcG1OeUJ6cGM4dFRNOGN5MUFKWVNnblZKSEFiY2prbTJjMnI1QXk1emRUdWNvMVNaclpJNS1Gd0hScXQzd1Z1VDk0bw?oc=5",
+          "summary": "Convenio Colectivo de Trabajo: buscan unificar la jornada laboral y ampliar las licencias de los estatales Elonce.com",
+          "published": "2026-12-15T18:04:35+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -157,10 +157,10 @@
       "homepage": "https://www.pagina12.com.ar/",
       "items": [
         {
-          "title": "“El desarrollo productivo de la Argentina no implicaba la necesidad del genocidio” - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPakRoR2UzdnZLZjZ0NWJ3T0dvZnl2S3JXanN5eS15cmVvNU1CdDdjUDkzM1FDOXJoc2NQMkdMMXdNV0NiZFkxRlFSVlVCTVBzOUlJSWhiR0NKaHpOT3hTRHNZa0Y5cWxzanFjaTdqcUlZeDBUcEFuX0k2Y3N5SDdtN1VpWUh0MGVoS3ZjZHpWVFZ4Rlk4akRYaXpTTnBLNmpmNEd5MG5OX0tpc045dEdiWGoyNFZGblFzTGVpbw?oc=5",
-          "summary": "“El desarrollo productivo de la Argentina no implicaba la necesidad del genocidio” Página|12",
-          "published": "2026-12-13T21:09:10+00:00",
+          "title": "Desalojos exprés y trabas a las expropiaciones: el Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUnhMZjBsWGRFSm5SMTRnaWxiU0VTb2NkaHpHczkzZzRTU3VhbUpQNkRLVVlPNlk3OGRnbzJlT2ZTbFd1X0VobjAyWnJzYTJaV0x6djlnWVhJQ3RiUDJMN19SRjZaTFBMNHdoNmhPaUpXWDMybEItTUMzZUNzbmFrTUtLWlBVSWVsMkRmVFZVMGJrU3Y2dTluNWt6ZVgtUXhmYThqZG5NM1VDYVNnQUQ4S1ljdnFPeE4tUnhoMUJrVFhpSWRiU0gyUmJrSl81WTBnSTBPc0ZCNVE3TEt3a3J1aFo5UmdtZlJHQlk3Ng?oc=5",
+          "summary": "Desalojos exprés y trabas a las expropiaciones: el Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada Página|12",
+          "published": "2026-12-14T12:37:04+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -168,10 +168,10 @@
           "source_image": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200"
         },
         {
-          "title": "El Gobierno y un proyecto para entregar la soberanía de las vías navegables - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGdOckZFVnE0Qmczb2MwZW41UlFGWElpQlBna3lNV3J6RHBsdW9WOEFZdHd3bV9ZVXFRVmpUa1l0Y01RZjdCOWhKOUpUenVSRE1QZ3VPQW9iYjV5LVFDUHlkSnM2bWw0WTVvejRJWUFaZkV6S0JveDF2SUFHYS1JNkZMRGtUUy1MWjlKd2EzZjVIQktIdHotOFJlQ1g1OXNYWl9yeElObUhWNmZwT2h1TDBaTW94Zw?oc=5",
-          "summary": "El Gobierno y un proyecto para entregar la soberanía de las vías navegables Página|12",
-          "published": "2026-12-13T21:35:24+00:00",
+          "title": "“Vamos a morir reivindicando el nombre de Evo” - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGdDcDV3UXlGV0ZVZGxyZnMxdjZXOG4tRVBIT04yVWlxTjhRVE5UdGpTTzNZVEpCalZXQlFISy1RcDl5dDJZVG1SR1phaEdycWdEZHRlRzJfSnNBc3FGbENoRXpvMFM4QkltQVpLdDBSTEVsRDB5Wi13dUcxYkNCNnI4Zy1Fd2RaMktRMQ?oc=5",
+          "summary": "“Vamos a morir reivindicando el nombre de Evo” Página|12",
+          "published": "2026-12-14T17:07:33+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
