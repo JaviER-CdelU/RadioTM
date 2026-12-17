@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:48:07.594206+00:00",
+  "updated_at": "2026-12-17T23:37:22.057581+00:00",
   "status": "partial",
   "description": "Titulares y enlaces; el contenido completo permanece en el medio original.",
   "groups": [
@@ -53,17 +53,6 @@
       "homepage": "https://www.lapiramide.net/",
       "items": [
         {
-          "title": "Una empresa uruguayense construirá un parque solar de ENERSA en Larroque",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbXQ1VWtfa283bnptRjdDN3ZiMUVwUGx0c2FPNjY0UXRxQ0phTFdQRDI0UWNuOWNTLU9wSzB0djZTYUVacGtCdkE4MDliNVRTMDZYdVF5WEE3RHVlWUhZWU9XM0gxR2NKZnJQNEoyT2hka1l5Z3R1SnZJa0ZDdFd6MjFtNUNrTVBhNWVXS2xvVW5DR0xfZVZlTERzWEhPcDFBWS1Ma2NJZ0FoaDQxZXpleEFVX3FUSHNXUHZoVlk1WTFSZ3ct0gHKAUFVX3lxTE4zdjV2bnlUVGlXQ3JvUjdTYlN5MGt2MGhnWUpaZ0s2N01sTDlIdDROOUxNX1pnQ1dDMGoxSV9zZXdNc19zQkVwQ3doVWVkWXp4V1ZyMTNyWjFteU50R05LU09SanJBVW5neWxWeTBVUnM5ODBUc0YzanZic2ZNTXRXMGtFVjJmLVNicE9rM2dzR0E4OUJ1el9mNHA2ZlJ6cTRFMVZHZHlJcHFqdmhDeFZoM2FhMUJ3ODN5OGxWUVU1bkFtZ19VNkhYRUE?oc=5",
-          "summary": "Una empresa uruguayense construirá un parque solar de ENERSA en Larroque La Pirámide",
-          "published": "2026-12-16T17:36:52+00:00",
-          "source": "La Pirámide",
-          "source_url": "https://www.lapiramide.net/",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.lapiramide.net/images/custom/favicon/favicon.ico?_v=v3-27",
-          "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
-        },
-        {
           "title": "Aníbal Steren fue el opositor más votado en una encuesta sobre las elecciones de 2027",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX050MnZMV2h1TTNYd1J0aHlaRTFrVklYVl9OcGlEczNiRDc3VFM1em9wdVlheXJDYlBXMFBrY1dwNng1d1gtS3pvcWRvSW0xZEhheFlGcGZSZUZMcU9pamJfTGZiLTdwdUluMnc5OTllVXBmbUZPbUkxV0xRZU9rOHNxcHA1d1NrcjJSa3RqMDBlMHZFaWcwY3ZKbTJjN3FrSVJjcFNkZV9TRzVkRU5HOVlxUDZHWGduS185bmMxY3c1UUpxdWxmVEVUZXdjUEZnWHNYOFhn0gHbAUFVX3lxTE9fcGI5SDZuT2VLTnZIRldWcGIzZV9xWUM1YUFqWnBiVDJqV3JJeTg2eXRfc0ZLR0ZVVzFtUGVvYWdyRHdKeWtxX0xXNUVYTG1TdkhwSlpxdDFISUpkVXJNSV9DZ3JQUXIyUlBZdk94TGU4Y2RGTmRyLTlCWV96aGtoQVUtQ3JfNjh4RVpTcm1DWl9CQXUzYXl1UTdNbU5NM3FOWkNQbk8tNnFaS0VUMUJ6WGJMSGc3MUxwbXhVNU1hc1llMlNSZ0RYd0FfWlhwTVBYRHQ0RnFmSk85MA?oc=5",
           "summary": "Aníbal Steren fue el opositor más votado en una encuesta sobre las elecciones de 2027 La Pirámide",
@@ -84,6 +73,17 @@
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
           "source_logo": "https://www.lapiramide.net/images/custom/favicon/favicon.ico?_v=v3-27",
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
+        },
+        {
+          "title": "Un entrerriano ganó más de $30 millones en el Quini 6",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT0NjNnp3SHhKMko5YmxxRzF0Y0djY1pfczhjbVFJejc4WDFYNnMtWnpqY0kwX3JldWc5d1BkcWhFcVVycVE1dlkzbF9lM29VeHRaUFotd2xpUWE5SE9IR0I2S1F4VkVRQlRUYVIyd0Y2c1dtVEtrTWF1b3RvNzQteWtVMl9UYlExSDNYVk5DSmZMdUp4XzdhRENXZ3ZQV1NFMDlKSWp3ZnlzQdIBrwFBVV95cUxOclNiMk1HbExZVFVjZ3JlR0lEMnNxSE0wS1E3Ty1Sa0VaUm1xRUFJbXdwWmR3ekMtUm1ENE5ZRkxaZE5rSXFLNk9jNUk0ZG40dkpEMTlKeldxbWVpaWFwcEhCT1hCSDAtTVVQa0JUNXVYVE9QR1Zxd1A4OUpDbGFjRDFDSHBSQy1ZREVrZ1NFanVSUlN6WE5rdnZMVUFXdjhFVTlLcjdtTjRhUWdkZ1Iw?oc=5",
+          "summary": "Un entrerriano ganó más de $30 millones en el Quini 6 La Pirámide",
+          "published": "2026-12-17T17:12:15+00:00",
+          "source": "La Pirámide",
+          "source_url": "https://www.lapiramide.net/",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "source_logo": "https://www.lapiramide.net/images/custom/favicon/favicon.ico?_v=v3-27",
+          "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         }
       ]
     },
@@ -95,10 +95,10 @@
       "homepage": "https://www.r2820.com/",
       "items": [
         {
-          "title": "Los tres ejes que Río Negro pide destrabar para integrar Gualeguaychú y Fray Bentos",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT0JWa0FMcm96RlMzU21LSms3MmNqelVKVE9FU1dYcXdRZHhYdkcyOU9ldjZrbWl3ZXhpZDM4UDhQUEpVT01iY2V3TERDQV92SF9RMEVHRklXbUM3aWtUeExFSEdnNDNDSHpKMEFLdTh2ay0ydkRVNlhiRHJWWFd6bEtfaTRxTncxTlpqcVhsXzhCSUhaRWQ5d2NrbWstWnZtX0lvc196bE1xYmhaZ2JpRDNNdnlpQlJxdzhzOHlIN044TGZNOENDcUFKT2jSAdIBQVVfeXFMTjllMURqUG1CNzlDLXl5T0haTHpTRmJYeVBYbzdyeHFLblFYYk84SERiV01WUGJCcTd6UktoNWZYLTduLVEzMHJXa0p1SWF4NkN0V0E5eUdUT1VfRmM2aEdyQlpuU0IxaG11ZmRlX29mTU9IWWlnRElLbXFQN09YOHRYSjA5ZzltUWVjSTF1TlBtZHhTM25fQWx5LXdHMFROQkFYY1pwcTk2eUgxTElUNHlCMVVwYzloRGlFUjdjM2J2N3E2eWVPVHVJRmtMRi12LU5B?oc=5",
-          "summary": "Los tres ejes que Río Negro pide destrabar para integrar Gualeguaychú y Fray Bentos R2820",
-          "published": "2026-12-16T21:34:58+00:00",
+          "title": "Ascensos en la policía: Quiénes son los efectivos promovidos en Gualeguaychú",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcl9kV19QSnBNQXdUQ0drS1JKenI3Y2tmdWxPUkxWVVFCb1dFdEFaa0l2OWVQNDNlT3N0SVl6bXNJOHI4U25na0R3T24tODVIYnNzZ3hTaS1QUHgwMkpISzFLRElCd3Fabk9OYTB6dTd3bDMzUWhIZ01YaU43UHd1UjJMVC1jLWwwYmQzeHN4S21kdEIzd1JpVl9Yb2FuZ2V1enBSZXdGUDRnbWdCSk5TV2xYeWNZNlVHOUZvSG1TRDMxQdIBxwFBVV95cUxNaTFYRlhGd3NrUWdNVVZvQ01McUM3eURNZmYzaVpoVGxjcHAyWXpjV0NrMXB2eGpwNmgtMGE1QUp3SEhSZVJVR1ZGNkVULTFFTjNxSWZpV21PbXFveWo2U2RoYVZoVGpaazFsMXFGY09Na3huZG5BazVERkZNSXJPQTE1YlgtbjBJaS1Kd1ZsNVg2TUhYTHYtdVh1a3NIZjJOSHNsOVRNb1lqa1JKa21EQ0ZTYmV2d19ZNHlNUzJPaE9Rei1pV0x3?oc=5",
+          "summary": "Ascensos en la policía: Quiénes son los efectivos promovidos en Gualeguaychú R2820",
+          "published": "2026-12-17T15:23:20+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -106,10 +106,10 @@
           "source_image": "https://www.r2820.com/images/custom/logo-social.jpg?_v=v3-45"
         },
         {
-          "title": "Infraestructura judicial: buscan reactivar el nuevo edificio de Tribunales en Gualeguaychú",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWExDTlNSSnFlNktEOWJzUEFiNFVtNUhUUkVnOTg4ekVLYTNyVzV6WXJhUjg2WWpBcjhsLVlqTWVTanBhQmFOXzBaRnhnMVU4UER4RjhqRHhMdm1ENGdxS1dpQTQxQWJiUmFQdkFCUWh6VHNfZVdqZmhkVEx0Y1Z0eWFrWHZGZkNqaVF0SmNjUkN3Sk9LaTJLa0JWc2NmemJjWWZFMWlJSmt1RXV4blptZnJabW1uZGI3dlpCSmJHeVFjalhpQzMwQzVnWnBScXVjTFA1WdIB2gFBVV95cUxPX01PVTBPc2VQb3UwRWQwQ1ZVMXBGS19YNWg4NGx6UTF3bXFYMU9pRC1ld09maU1mV3duUHRDSWQ0WGpQZXRJajd1ZUxWRk9FTjBCbi1KN1FLbGRlTFM0ZzRUMFFvYmV5aWYzdDMwZDFLeTVycmdLc3kyV0VXVzdWeHdnLWxOb0EtN2pkb3g0UFV3QnAzUlNjV3VUWFRPYTRsekgzTUJTQnRwbFlVc2E1b2tfUzQ0SUM2UnNSR2JiRVlDZWFRWlRYc0I0SlpMdjNRdG1ya0NLRE5zUQ?oc=5",
-          "summary": "Infraestructura judicial: buscan reactivar el nuevo edificio de Tribunales en Gualeguaychú R2820",
-          "published": "2026-12-16T18:43:35+00:00",
+          "title": "Los tres ejes que Río Negro pide destrabar para integrar Gualeguaychú y Fray Bentos",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT0JWa0FMcm96RlMzU21LSms3MmNqelVKVE9FU1dYcXdRZHhYdkcyOU9ldjZrbWl3ZXhpZDM4UDhQUEpVT01iY2V3TERDQV92SF9RMEVHRklXbUM3aWtUeExFSEdnNDNDSHpKMEFLdTh2ay0ydkRVNlhiRHJWWFd6bEtfaTRxTncxTlpqcVhsXzhCSUhaRWQ5d2NrbWstWnZtX0lvc196bE1xYmhaZ2JpRDNNdnlpQlJxdzhzOHlIN044TGZNOENDcUFKT2jSAdIBQVVfeXFMTjllMURqUG1CNzlDLXl5T0haTHpTRmJYeVBYbzdyeHFLblFYYk84SERiV01WUGJCcTd6UktoNWZYLTduLVEzMHJXa0p1SWF4NkN0V0E5eUdUT1VfRmM2aEdyQlpuU0IxaG11ZmRlX29mTU9IWWlnRElLbXFQN09YOHRYSjA5ZzltUWVjSTF1TlBtZHhTM25fQWx5LXdHMFROQkFYY1pwcTk2eUgxTElUNHlCMVVwYzloRGlFUjdjM2J2N3E2eWVPVHVJRmtMRi12LU5B?oc=5",
+          "summary": "Los tres ejes que Río Negro pide destrabar para integrar Gualeguaychú y Fray Bentos R2820",
+          "published": "2026-12-16T21:34:58+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -126,10 +126,10 @@
       "homepage": "https://www.elonce.com/",
       "items": [
         {
-          "title": "Oficializaron por decreto el aumento salarial para docentes de Entre Ríos - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd29EUjRVOXNJYkVkRXd6S2dXdFp0OWgxMlA3VHhOME04WTZLTjdLZWZNWWl5TDdxLTZZWGZsT1dETHBqNFphT05ZNXJoUEtzempJaG8tNFJibTg1QWtWNEkyRmZpaWhocEkyRlhoZzRRVnZpbnczLWZBMldud2MzeGZWUVc5dDI3STA5bnhQNi1HcWxvTXF4UDN0ckJqdDluOEFxSk9XZl8wMnRYWFHSAacBQVVfeXFMUEo2WUhZaHhvMVdqcFFIS0ZCb1RwMi1TU2dPMmNSMUZuanhmV1NvXzBUUTlibXlsY0Z1a2lMem11VGsxNGpRYV9YbGFobDA2Nm1uNzVXUTFpcTRwamxjQUt1MGZGd3RnaFBVNmdWMnhTUWFzbTBVeGgtSVZ4amlGZmFpZ3hnOWdMNGRUc3lzamhzdHh2QmprZzM5MVhmWl9FUmxnR3JvQmM?oc=5",
-          "summary": "Oficializaron por decreto el aumento salarial para docentes de Entre Ríos Elonce.com",
-          "published": "2026-12-16T14:43:06+00:00",
+          "title": "Rige alerta por tormentas en Entre Ríos: cuándo llegan las lluvias y qué zonas afectarán - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGFEamtMcTNwOHBfbHNLazFUeFRsZjNGNmlJbHNISUhaTE5oU2RydU9QUEJBVWVjUmpUeFl3bTFoeGRuZXRvOG5HdE03TU00YU10RmRjUzlSNEZsZzBMVEpBQzhRakFhRmQ4X2FmRzcwbDZ6T1RXMUdiUXRSNVQydkV6clBkMTFlbk5oMktkaWZMSmlfWXJCZTZLbU1pUEREU2dlRldoQ2ZRdEtHbW03NTc4R3pxSUhrSW5DbHd6b1XSAboBQVVfeXFMTjQtbVpfc1dKOEhPRkp0aDN3WmFpUkhsN0hlVHh2Yk1hQ0xiTGxQVnBrcWZaOFU4a29COERfVmJ2Qm9JS24yZDlDemdCajF0Vnh3SVpXcXh5VmVicUg1aHc5TXhXcUxINHVfZExLSWg5ZkxRMHBSb08wbkR4T0dkSlFQYWVkR2FsOVhPV0oyOUZJODBmNnhTT0pwN1RLMTJOS1ptekd5MEg3M0U0NXNxZjR6T3RIdW54Zjdn?oc=5",
+          "summary": "Rige alerta por tormentas en Entre Ríos: cuándo llegan las lluvias y qué zonas afectarán Elonce.com",
+          "published": "2026-12-16T21:20:54+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -137,10 +137,10 @@
           "source_image": "https://www.elonce.com/galeria/sitio/marca-de-agua4-jpg.jpg"
         },
         {
-          "title": "Rige alerta por tormentas en Entre Ríos: cuándo llegan las lluvias y qué zonas afectarán - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGFEamtMcTNwOHBfbHNLazFUeFRsZjNGNmlJbHNISUhaTE5oU2RydU9QUEJBVWVjUmpUeFl3bTFoeGRuZXRvOG5HdE03TU00YU10RmRjUzlSNEZsZzBMVEpBQzhRakFhRmQ4X2FmRzcwbDZ6T1RXMUdiUXRSNVQydkV6clBkMTFlbk5oMktkaWZMSmlfWXJCZTZLbU1pUEREU2dlRldoQ2ZRdEtHbW03NTc4R3pxSUhrSW5DbHd6b1XSAboBQVVfeXFMTjQtbVpfc1dKOEhPRkp0aDN3WmFpUkhsN0hlVHh2Yk1hQ0xiTGxQVnBrcWZaOFU4a29COERfVmJ2Qm9JS24yZDlDemdCajF0Vnh3SVpXcXh5VmVicUg1aHc5TXhXcUxINHVfZExLSWg5ZkxRMHBSb08wbkR4T0dkSlFQYWVkR2FsOVhPV0oyOUZJODBmNnhTT0pwN1RLMTJOS1ptekd5MEg3M0U0NXNxZjR6T3RIdW54Zjdn?oc=5",
-          "summary": "Rige alerta por tormentas en Entre Ríos: cuándo llegan las lluvias y qué zonas afectarán Elonce.com",
-          "published": "2026-12-16T21:20:54+00:00",
+          "title": "Feria navideña en el Mercado Sud: habrá artesanías, gastronomía y espectáculos - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV2NERDIzNERjNGQxY3pzcTh1eGxHbkdsempYTmZFWVBXeHdob1R3Y2swOWJKY2J0eVZ1bjM2bjh0MFNaZVdIZi1Td3RQZC1xaTc3ZDR5VllUekRCREMzcF9nSGZwRlZvTEx2azRRMXpvZkdydElqaEpiSmVsaE5yTlJWZGdXQzU3Q0dJT0VmZjE2Wkw5Mm4wRjdDTWxzZURrSkFJZ1djSjhNR3UwUmJTOVA5WlFTR2VEaElLZlBJUQ?oc=5",
+          "summary": "Feria navideña en el Mercado Sud: habrá artesanías, gastronomía y espectáculos Elonce.com",
+          "published": "2026-12-17T22:33:59+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -160,11 +160,11 @@
           "title": "Las tierras de Mendoza son ajenas - Página|12",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JMm9jQ3JtQXFtNEhUVHNqWHJ6bWRuVDYtdlFfMUtSOGdySzBEekl5UThiRWFSdFVkblFUemNHNU9UcTNWbk5lcHNoV01SakVRRU1DNlhVY1Jvdjl0bjB5TU9tQ2djVndsZTFyWVFPTDl2bkV3RTdtUTh6cXh6QQ?oc=5",
           "summary": "Las tierras de Mendoza son ajenas Página|12",
-          "published": "2026-12-16T02:17:30+00:00",
+          "published": "2026-12-15T22:01:00+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=172&mxId=00000000",
+          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=174&mxId=00000000",
           "source_image": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200"
         },
         {
@@ -175,7 +175,7 @@
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=172&mxId=00000000",
+          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=174&mxId=00000000",
           "source_image": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200"
         }
       ]
