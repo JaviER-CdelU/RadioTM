@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:25:22.646352+00:00",
+  "updated_at": "2026-12-17T19:48:07.594206+00:00",
   "status": "partial",
   "description": "Titulares y enlaces; el contenido completo permanece en el medio original.",
   "groups": [
@@ -10,6 +10,17 @@
       "type": "Web",
       "homepage": "https://lacalle.com.ar/",
       "items": [
+        {
+          "title": "Planificación y desarrollo. Antes de discutir quién, acordemos hacia dónde - lacalle.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzdIQ25hdFV1MlhPejJ2V0NMcTVrdXQ2SGpmbkl5eFBpNG5ISy14ck1mTVNTdlpBZkwwNGFubVYyMFpaVlROaVBUS3pXYTFwOE1NZTFjMU92WnNfWGdET3NEWjVrZ2hnWnBRb3RlUHItWDQ5cldTSlBuMTlhemFDSnFoUmFIYWJRbWNYQ1NJUDNtTE9PdlNvbnRYNjA?oc=5",
+          "summary": "Planificación y desarrollo. Antes de discutir quién, acordemos hacia dónde lacalle.com.ar",
+          "published": "2026-12-14T00:31:49+00:00",
+          "source": "Diario La Calle",
+          "source_url": "https://lacalle.com.ar/",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
+          "source_image": ""
+        },
         {
           "title": "El programa “¿Dónde estás hoy?” relevó a 783 estudiantes de Concepción del Uruguay - lacalle.com.ar",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2J5dlhGclBHbW1hY2ZyRmZsLVhLRkZVMmh5Ni1vYkM4X2tWTjN3dEt5aXp1RE1Idkh1X3pOd2M5T2FKYjVKWGtqMU4zMS1LNzZDblR3clNqQWRmQVRMQUt2N1RyNXI1Z3dxOEFOWUFhYmV3dUFxSVBDbHZ4Z2hKa2ZLTURZemZaOUZadS05VUpGYUc2X3BRM0MtR25CaE5xNDNlcQ?oc=5",
@@ -26,17 +37,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEFRYktqRWp4WllYVjhDSTlGMkRaZ3E2Wk9pdGtUR1BUOHlPY1VBaFppZzBRcXV5YkMwcExwN1lzdDRIMlJXRHV3NXpNOTR6eE1YeDl3SERnWjhJazh1TlpxTXZ6QkljaGRDODZYYldfUmo4ZHNCd0puSGJ1XzJjaV9HMjZmZC03b2JmenBJaWdGdXlDeW1yR1VIS3duZnVwR3A2WkJNeERLQQ?oc=5",
           "summary": "Se realizará la segunda Peña de Salud Mental “Encontrarnos” en Villa Las Lomas Norte lacalle.com.ar",
           "published": "2026-12-12T22:29:18+00:00",
-          "source": "Diario La Calle",
-          "source_url": "https://lacalle.com.ar/",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
-          "source_image": ""
-        },
-        {
-          "title": "Tránsito: se labraron 383 multas y se retuvieron 51 vehículos durante noviembre - lacalle.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRVZFOUFkRzBkUy1UNldUeDliWDFvVS1Oa3VlaGs1aVU0cEZ4V1F0WGhKWnE2NUJnUUZZb3lXLUdrVEYySkJWRTFhYmRXaUthTUhFOGxQSDJNaGlHamtwTGphLTl4dkVfWmh4U3Y3SlhMelBoQ3FfQlROc2E3NTVzN3ZXWGUzQUpuQzF5Qjk5d0tWdDNuNTE5dktSRzdoN0IzUVd3MA?oc=5",
-          "summary": "Tránsito: se labraron 383 multas y se retuvieron 51 vehículos durante noviembre lacalle.com.ar",
-          "published": "2026-12-11T21:44:01+00:00",
           "source": "Diario La Calle",
           "source_url": "https://lacalle.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -64,10 +64,10 @@
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         },
         {
-          "title": "Buscan tránsito urgente para una perrita que quedó sola tras el fallecimiento de su dueño",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNUh5WTk0bGdabk82Q0NxeHFGcWFmRlhFN3ExZ002cERtWkdxMGJDNHNnWWNDc2FwbXpNMXoxbjFQRklsOGpCeFhuUWlQajhEcmI0MXRxM0pTVWlKYzFIV183R0gxQmlVQUFJT1Z1UXJJZEJlOHd3VGlfYW9GSjBxajNTRnhzMGFITTQ5M1ZCdVlMeWwtamNQWlZISG9FZWdGMDJydG11UUQzbkdKaDZlLUdPSzB0cG5jcUZ4LWM2LUp5RFZBNWR6eVpWUE5pZmt0ZUJwSlZ3ODU0YTDSAeABQVVfeXFMUEhHNWdpT3lpbzluTFdPbFdPNEVDcVpPZEJZbWd3d09oZGNPTWNxR1F6bWhxRFc4Sm9WdHNzcm0zd0QzUXpHMWZIU0xSUEowenVDYkozMzhMeDBfODlSQ0RWMTZGYzdESlBMQlNXZzlIbWhHb1BFUEFRRHJRb2I3czA1azM4NV9tM2oydUtzeURwOWM3WkpDN3cybWZ5Y2FINWEtTmlHcTNCeFFVTjR4dFgwdGhOa0dlZldKRWlBeTVWYkk2RENqaExOamNyaFlybFZWTlI1UFQ3N084Y3QtUjA?oc=5",
-          "summary": "Buscan tránsito urgente para una perrita que quedó sola tras el fallecimiento de su dueño La Pirámide",
-          "published": "2026-12-16T22:22:13+00:00",
+          "title": "Aníbal Steren fue el opositor más votado en una encuesta sobre las elecciones de 2027",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX050MnZMV2h1TTNYd1J0aHlaRTFrVklYVl9OcGlEczNiRDc3VFM1em9wdVlheXJDYlBXMFBrY1dwNng1d1gtS3pvcWRvSW0xZEhheFlGcGZSZUZMcU9pamJfTGZiLTdwdUluMnc5OTllVXBmbUZPbUkxV0xRZU9rOHNxcHA1d1NrcjJSa3RqMDBlMHZFaWcwY3ZKbTJjN3FrSVJjcFNkZV9TRzVkRU5HOVlxUDZHWGduS185bmMxY3c1UUpxdWxmVEVUZXdjUEZnWHNYOFhn0gHbAUFVX3lxTE9fcGI5SDZuT2VLTnZIRldWcGIzZV9xWUM1YUFqWnBiVDJqV3JJeTg2eXRfc0ZLR0ZVVzFtUGVvYWdyRHdKeWtxX0xXNUVYTG1TdkhwSlpxdDFISUpkVXJNSV9DZ3JQUXIyUlBZdk94TGU4Y2RGTmRyLTlCWV96aGtoQVUtQ3JfNjh4RVpTcm1DWl9CQXUzYXl1UTdNbU5NM3FOWkNQbk8tNnFaS0VUMUJ6WGJMSGc3MUxwbXhVNU1hc1llMlNSZ0RYd0FfWlhwTVBYRHQ0RnFmSk85MA?oc=5",
+          "summary": "Aníbal Steren fue el opositor más votado en una encuesta sobre las elecciones de 2027 La Pirámide",
+          "published": "2026-12-16T23:03:19+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -75,10 +75,10 @@
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         },
         {
-          "title": "Se agotaron las plateas para Ke Personajes en la Fiesta de la Playa",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNczB2NFo5ZHBQVFFHbnA5T0NRRGh4bnhxNzNjdWRFYjk5SS12aEhJbnY1WE5TaHZPR1VPd2M3SHpsWjhKbVNZVzRINnZ2OTRxSGRLX0pPcWxZUHA1b3lkeWFWd0UwQVRNdjYtN3pQYVFkUmtvWFQ2X3VpdS14QmNCOF9URlJaYVRZOHl1YkdhYlVaQ05FNW5JYlpDc1BNdWp2SHJpVHZoQUFuUXYzd0h6eERIZlI4RnhoV1RlQU1n0gHDAUFVX3lxTFBkOExNcDhGd1FySEVLOUk4NzFNcEtyRUtyTzVKVTg0YU5fTTM3X2NaZFRCRWlMcDlKSW9iV0JVS1NxdDJLVXRQQkV4M3ZzTTVselVqd0cyTGFyVFJTVTNTeE40TUxSb3I4TUVsRDYyZWc5MVNILXFZQUNPRW4ySWFXWi1xT0ozZ0E1bUJiMGV5NzAtSGhxUXNIUEhxRXFLZzhLZE9oTzlHQTJoaDZMdnpna21WR0pPUlVHVm1haF84Mmpabw?oc=5",
-          "summary": "Se agotaron las plateas para Ke Personajes en la Fiesta de la Playa La Pirámide",
-          "published": "2026-12-16T14:46:18+00:00",
+          "title": "Concepción del Uruguay recordará a Pocho Lepratti a 25 años de su asesinato",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYl9lMlMxT3NweENFYzNfZlBpWUFyN0pQY0Y2NFVWWG9ieWNOOVJrWHFZU3VuVzRBeldvaE55bnJ5UVEwVUJTa3A2QV9WOFNNb3lQSkRuall2dVd3ZW5wanlxUkNRa1dIR0dKQWJZSURucmszb0lJQ2dLa1BfY042OHlBeDNhT3ZKTEhodlVUbzI0MUszZURNYUtvUnVZbkdwVFVlR2ZuOEVVM3BTbEFhOUNUcThzdklKaWVnNFJRc01Vc0g2VW9aaNIBzgFBVV95cUxPMjB3U2hNSk5EeHB5WjRlMURFUUxPZ05SNk5xd3l0Z2tvLVZDRDE5eklpX3kwR3FKdkVWWGFSNDVqTDhUamZHWlZvSm50UlNGbGtsblhqRkMtelc0ZlFmVHV1ZVAyRmdmQ3JLVDV5QVhwQmhDTGtPYU5MYzFIdTNldW5iRDFlc2pjcUhkQnI4R3RSVkNBMmlHQjcwWmNvVE5hRHZpSjViWXBMQm1vc1N0ZkkwNm9QMkFkeXVQbmxlNUx5R0N3ZFktYXdGZGZ0QQ?oc=5",
+          "summary": "Concepción del Uruguay recordará a Pocho Lepratti a 25 años de su asesinato La Pirámide",
+          "published": "2026-12-15T14:42:43+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -106,10 +106,10 @@
           "source_image": "https://www.r2820.com/images/custom/logo-social.jpg?_v=v3-45"
         },
         {
-          "title": "Laplacette respondió a las críticas internas en la Cooperativa Eléctrica: \"No accedimos a sostener viejos privilegios\"",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaFVkaU5WTHBMeUo1V2dQWWRKQnlLN3YwSUs2QWo4LVhWdmlZVl9GTmFQSVdjOTVsel9TNVBMbjlXcnVrQ3hZLTJTME9RZE9NbUVKTVlNWTZvRXNHMS10OXRsVy1IQlZvNHhxcjFlUWM3SWpGOGxlQ0t6UkVBck9KODZ0TzN2cmdrYVdmRVFPMXJCTDZQdWhYa3RRTmk4V0NBWDhDdGpkNHRPVUVOVE1MSHdZUC1HUFNtX0hDNmRhcVNlUVdOTUg1aUZ3NGYwR2JTc1B2RGJYMVJtT0NXLUZYOGVrbTVoenV3cE44ZGViZHFHT083VWJr0gH8AUFVX3lxTFBpS1JMTW5KWEgzTjhJSDB5anNDZ09zRnJWTUtqbEQ2NjdhOWFqcUVBSzRvczNQVlVvQ2NnWVlkVWdOVVZQWEtaNnhzeFlTNUIyVmctdDEwVE5INzRtcTFrRU8zTVdQQklwcTNodkhmME55Z0ZyUmpZNlRPd1JkRE5STzJyWXZReWpncUtPWTlKQTVqRXJMWUwta3N1a3hCSWZKYTRleGhoOGlnajRJT3dodGNISUJyZG1jMDhiLUJnaVNVY25ob3M4NEQ3SzRETTVYZHFONlNZakJ6TWJfSlFCMWVGZHR5ek1ydlFoYWkyeDMzcjgyMjRpdzh3Zg?oc=5",
-          "summary": "Laplacette respondió a las críticas internas en la Cooperativa Eléctrica: \"No accedimos a sostener viejos privilegios\" R2820",
-          "published": "2026-12-16T19:19:56+00:00",
+          "title": "Infraestructura judicial: buscan reactivar el nuevo edificio de Tribunales en Gualeguaychú",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWExDTlNSSnFlNktEOWJzUEFiNFVtNUhUUkVnOTg4ekVLYTNyVzV6WXJhUjg2WWpBcjhsLVlqTWVTanBhQmFOXzBaRnhnMVU4UER4RjhqRHhMdm1ENGdxS1dpQTQxQWJiUmFQdkFCUWh6VHNfZVdqZmhkVEx0Y1Z0eWFrWHZGZkNqaVF0SmNjUkN3Sk9LaTJLa0JWc2NmemJjWWZFMWlJSmt1RXV4blptZnJabW1uZGI3dlpCSmJHeVFjalhpQzMwQzVnWnBScXVjTFA1WdIB2gFBVV95cUxPX01PVTBPc2VQb3UwRWQwQ1ZVMXBGS19YNWg4NGx6UTF3bXFYMU9pRC1ld09maU1mV3duUHRDSWQ0WGpQZXRJajd1ZUxWRk9FTjBCbi1KN1FLbGRlTFM0ZzRUMFFvYmV5aWYzdDMwZDFLeTVycmdLc3kyV0VXVzdWeHdnLWxOb0EtN2pkb3g0UFV3QnAzUlNjV3VUWFRPYTRsekgzTUJTQnRwbFlVc2E1b2tfUzQ0SUM2UnNSR2JiRVlDZWFRWlRYc0I0SlpMdjNRdG1ya0NLRE5zUQ?oc=5",
+          "summary": "Infraestructura judicial: buscan reactivar el nuevo edificio de Tribunales en Gualeguaychú R2820",
+          "published": "2026-12-16T18:43:35+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -160,11 +160,11 @@
           "title": "Las tierras de Mendoza son ajenas - Página|12",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JMm9jQ3JtQXFtNEhUVHNqWHJ6bWRuVDYtdlFfMUtSOGdySzBEekl5UThiRWFSdFVkblFUemNHNU9UcTNWbk5lcHNoV01SakVRRU1DNlhVY1Jvdjl0bjB5TU9tQ2djVndsZTFyWVFPTDl2bkV3RTdtUTh6cXh6QQ?oc=5",
           "summary": "Las tierras de Mendoza son ajenas Página|12",
-          "published": "2026-12-15T22:01:00+00:00",
+          "published": "2026-12-16T02:17:30+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=170&mxId=00000000",
+          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=172&mxId=00000000",
           "source_image": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200"
         },
         {
@@ -175,7 +175,7 @@
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=170&mxId=00000000",
+          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=172&mxId=00000000",
           "source_image": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200"
         }
       ]
