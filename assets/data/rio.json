@@ -1,16 +1,16 @@
 {
   "port": "Concepción del Uruguay",
   "river": "Uruguay",
-  "current": 3.16,
-  "previous": 2.76,
-  "variation": 0.4,
+  "current": 3.48,
+  "previous": 3.16,
+  "variation": 0.32,
   "trend": "CRECE",
-  "official_updated": "16/12/2026 00:00",
+  "official_updated": "17/12/2026 00:00",
   "previous_updated": null,
   "alert": 5.3,
   "evacuation": 6.3,
   "source_url": "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
   "source": "Instituto Nacional del Agua (INA)",
   "status": "ok",
-  "checked_at": "2026-12-16T18:49:57.608325+00:00"
+  "checked_at": "2026-12-17T19:14:34.398079+00:00"
 }
