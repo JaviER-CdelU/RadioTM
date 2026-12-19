@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:57:10.479753+00:00",
+  "updated_at": "2026-12-19T01:16:15.458462+00:00",
   "status": "partial",
   "description": "Titulares y enlaces; el contenido completo permanece en el medio original.",
   "groups": [
@@ -10,6 +10,17 @@
       "type": "Web",
       "homepage": "https://lacalle.com.ar/",
       "items": [
+        {
+          "title": "La Coprotur realizó un balance anual y definió líneas de trabajo para 2027 - lacalle.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVkJLVGdzd0g4aEY4VWhVR3hHTnEzUUpONmtFNFItMkRwcW9aMF9UOVRoZlVUbEZ2Y0NMMTR5YzMzVHludTdZaWg1dUFCYnFxM3VvTXRvNGsxaWZNR2E0LWpraDRXbDNIbElPM1JhVC1tWVg4UG9MdEhxSG5xbFBPQkN3YUMyNmU5VTNMYnJBRTNNUTZDWW1vWXVCTnpQRzg?oc=5",
+          "summary": "La Coprotur realizó un balance anual y definió líneas de trabajo para 2027 lacalle.com.ar",
+          "published": "2026-12-18T15:13:55+00:00",
+          "source": "Diario La Calle",
+          "source_url": "https://lacalle.com.ar/",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
+          "source_image": ""
+        },
         {
           "title": "Planificación y desarrollo. Antes de discutir quién, acordemos hacia dónde - lacalle.com.ar",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzdIQ25hdFV1MlhPejJ2V0NMcTVrdXQ2SGpmbkl5eFBpNG5ISy14ck1mTVNTdlpBZkwwNGFubVYyMFpaVlROaVBUS3pXYTFwOE1NZTFjMU92WnNfWGdET3NEWjVrZ2hnWnBRb3RlUHItWDQ5cldTSlBuMTlhemFDSnFoUmFIYWJRbWNYQ1NJUDNtTE9PdlNvbnRYNjA?oc=5",
@@ -26,17 +37,6 @@
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2J5dlhGclBHbW1hY2ZyRmZsLVhLRkZVMmh5Ni1vYkM4X2tWTjN3dEt5aXp1RE1Idkh1X3pOd2M5T2FKYjVKWGtqMU4zMS1LNzZDblR3clNqQWRmQVRMQUt2N1RyNXI1Z3dxOEFOWUFhYmV3dUFxSVBDbHZ4Z2hKa2ZLTURZemZaOUZadS05VUpGYUc2X3BRM0MtR25CaE5xNDNlcQ?oc=5",
           "summary": "El programa “¿Dónde estás hoy?” relevó a 783 estudiantes de Concepción del Uruguay lacalle.com.ar",
           "published": "2026-12-12T22:34:51+00:00",
-          "source": "Diario La Calle",
-          "source_url": "https://lacalle.com.ar/",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
-          "source_image": ""
-        },
-        {
-          "title": "Se realizará la segunda Peña de Salud Mental “Encontrarnos” en Villa Las Lomas Norte - lacalle.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEFRYktqRWp4WllYVjhDSTlGMkRaZ3E2Wk9pdGtUR1BUOHlPY1VBaFppZzBRcXV5YkMwcExwN1lzdDRIMlJXRHV3NXpNOTR6eE1YeDl3SERnWjhJazh1TlpxTXZ6QkljaGRDODZYYldfUmo4ZHNCd0puSGJ1XzJjaV9HMjZmZC03b2JmenBJaWdGdXlDeW1yR1VIS3duZnVwR3A2WkJNeERLQQ?oc=5",
-          "summary": "Se realizará la segunda Peña de Salud Mental “Encontrarnos” en Villa Las Lomas Norte lacalle.com.ar",
-          "published": "2026-12-12T22:29:18+00:00",
           "source": "Diario La Calle",
           "source_url": "https://lacalle.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -137,10 +137,10 @@
           "source_image": "https://www.elonce.com/galeria/sitio/marca-de-agua4-jpg.jpg"
         },
         {
-          "title": "Docentes universitarios esperan un aumento salarial de hasta el 34% en enero - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzBXbGpBdlNjSE04QWdZUWdSci1YeFZLTjJwcVZvQ0JVZndTQy1PZkFhSVBDR3dCamczZTVFSDNRbWxES0dRM2tOTE9BMWYtREVjcUhHWnA5bWlEcHBOcnVUVWZMRlhTSDdvcGVpNTZIMFZyeUhNcjVVVXQ5ekw0RkQ4SVR4cFVERTlWRHBNS0VFYWJrOFZLelE1QUYzRms5YkdHTdIBngFBVV95cUxObzBaWFpaU0xiS00tUUVCdEhuX1JNM2ZzQzFBRjk2dDBuckZQS3A5UkZSUlFjTW1oS0l3alNPdEFXcGVLWXY5WmY2YVNoX0pFTXBPbWlEY3RJak1NaFFTMEZnajNldmNsVlJmQ08yMV8xM2NtbGRlX3E1RFN0eUhVM0VKYmQyUFAtRUx2dHV3Zmc3b1A4QnZKUl91ZzdVZw?oc=5",
-          "summary": "Docentes universitarios esperan un aumento salarial de hasta el 34% en enero Elonce.com",
-          "published": "2026-12-18T14:39:00+00:00",
+          "title": "Una mujer deberá cumplir reglas de conducta por amenazar y hostigar a veterinaria de Paraná - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdE5uYjFRZnRwa05rcTNRaTItb0VRT3ZyMUlRTUl6dVlObTRMWHNnYTZndTY1M3R0MTFjWUlvcFdac2YwQjFSV3lGXzVDR2NKQ3EycmtTM3BBdkZwNEhld0NWMDBBVFZ1R2JJeGs3OXdRT1JBXzBYVEFKUmpxRDFYVTRlWmpHRDR5TmMxVzlvYTQ4MHdINk5qQjhrMNIBlAFBVV95cUxPWXp1T09qNU81dV9GSGhMX2pXT3RtZTltbUpneHA1QmU5Rm93WjRfenVNY0dPUkFMajZ2dEpBc1R1UDRrcm9QVUpGaGpYMFQtVXV0TlhIeFNpdE14dkhmbkhwaTloVExVV0g3T2QxdVdCaTkzOEZTYWFiRHo2MTVTanR2SzNIamplWTQ1bU1zU0pybWRX?oc=5",
+          "summary": "Una mujer deberá cumplir reglas de conducta por amenazar y hostigar a veterinaria de Paraná Elonce.com",
+          "published": "2026-12-18T09:14:20+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
