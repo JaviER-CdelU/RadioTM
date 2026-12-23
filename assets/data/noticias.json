@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:52:48.295780+00:00",
+  "updated_at": "2026-12-23T20:43:51.197921+00:00",
   "status": "partial",
   "description": "Titulares y enlaces; el contenido completo permanece en el medio original.",
   "groups": [
@@ -10,6 +10,17 @@
       "type": "Web",
       "homepage": "https://lacalle.com.ar/",
       "items": [
+        {
+          "title": "Realizaron la segunda Peña de Salud Mental en Villa Las Lomas Norte - lacalle.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDNBOHhWS1hWNGhTM2lDZ0JuMXo0ZDN3bWpGSFpUNlZwQlJRam1ZMDJpY2J1cHlYdDZzQ0tWMDR2dDg2aW9VYlo2STNDZVRMZFFla0NUdDRYbXlfNS1Qd083OFZsSnRrNmVxSGgxMFRVS2E4QzZIUmZiU0lVTmpETmc1OGNydzZoN2NFbW9vb1czXzUzVXc?oc=5",
+          "summary": "Realizaron la segunda Peña de Salud Mental en Villa Las Lomas Norte lacalle.com.ar",
+          "published": "2026-12-22T21:47:04+00:00",
+          "source": "Diario La Calle",
+          "source_url": "https://lacalle.com.ar/",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
+          "source_image": ""
+        },
         {
           "title": "La Coprotur realizó un balance anual y definió líneas de trabajo para 2027 - lacalle.com.ar",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVkJLVGdzd0g4aEY4VWhVR3hHTnEzUUpONmtFNFItMkRwcW9aMF9UOVRoZlVUbEZ2Y0NMMTR5YzMzVHludTdZaWg1dUFCYnFxM3VvTXRvNGsxaWZNR2E0LWpraDRXbDNIbElPM1JhVC1tWVg4UG9MdEhxSG5xbFBPQkN3YUMyNmU5VTNMYnJBRTNNUTZDWW1vWXVCTnpQRzg?oc=5",
@@ -26,17 +37,6 @@
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPclNCZllaMmpvTE5VMWhYZ3NWYlJSdUlEN1pVcEtia20zMngzUnNFOE9ZbS1ybnYtS2tTbXVnV081NHFNbUoza25vazlTMy03R2Q1VHdMYjl1bDVvZjluSjNLLW9USzRlN0pPYnJHN1o5Z2hyRUpsZWQ0Sy04di1SVWtCNmVZOEtxMHdpM1BPSVJVLXgyMFZJX1BtUDJySHRYNlB1ck5FNzBuQjNNYlJRT0lOUEpGVDA?oc=5",
           "summary": "EnvejecER llevó controles de salud y actividades de promoción de derechos a personas mayores lacalle.com.ar",
           "published": "2026-12-18T15:11:18+00:00",
-          "source": "Diario La Calle",
-          "source_url": "https://lacalle.com.ar/",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
-          "source_image": ""
-        },
-        {
-          "title": "EL VOTO BRONCA TIENE REMEDIO - lacalle.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fX2xtWU5NUXlIazdCOEhVQjl2UkFNd011U1ZDbWVDbDF0ZklRX0xVbndTN2phbjRwa09JVzk1QXNBVW9hSDhad3JOckZNWENVUUhLUG9KZ3pnaFNYRERTd3NB?oc=5",
-          "summary": "EL VOTO BRONCA TIENE REMEDIO lacalle.com.ar",
-          "published": "2026-12-18T18:16:29+00:00",
           "source": "Diario La Calle",
           "source_url": "https://lacalle.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -64,10 +64,10 @@
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         },
         {
-          "title": "A 95 años de la habilitación del Policlínico Regional del Litoral “Justo José de Urquiza” (1931-2005)",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUnNId3dFaEZKaWloeUl4WDRVbjZoS211LXllUXdWTUdYVk02OThOSUkzTlpiblNIanYwXy1UMTZCYzQ2eXhfVVlPMEVndUk5cTNMWEhIREdVMG1iV19XWHAtczhLbnlWd28tNHVQSXJOc3dyX1FWbkJKNkl3WlpkN1lNb1NJQ2tlamxCMmNMc2E0ZFhsMjFFTFlmR1lrakRWY3kxeWJiMHZrNk0taFJ0QjdveGUtckhkTnRwTC00MDNORXNTVkY5RXNremw1YU1qRkpoc3VRVUxYSHpWNnFFdThfTElRUdIB6wFBVV95cUxPUi1IQnJpVnlpQmowbjZQek40c2JfeWIxZEsxZDJWWVdjT1dxbHNnU3hoN0N1UnVTcUlzeTVTUDc3Q2JFNllUa1ZYRWVoSmRheE5RV1drVEMtYkxjV2FFaEJBN2tuVlk0djFENHVvZnVTUUtzbnB5aVZwLXFQdDdzUVkzZ2FXdVlQc2dKTUx1eGNWZDlyOUh3bmZyNFg2ZUtLUm5YdURMY21nam9ucjVuWTluUEZrdktqb210VE5fbkRIOHl6SEV3b1J2Q20tZ3BNRnk0cXBDN21zZGpfNlFORDNZdk16NmJMMV84?oc=5",
-          "summary": "A 95 años de la habilitación del Policlínico Regional del Litoral “Justo José de Urquiza” (1931-2005) La Pirámide",
-          "published": "2026-12-22T19:50:50+00:00",
+          "title": "Recolección de residuos durante las fiestas",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFhXUzN0Q3BOYXdwRmRtQ3lla3VZWGhWNm1QV3FIUFdxcTZHNm5oT3FUVVVObXVTWlNvQ3JqcFJIZkQ2aXlFOFFRQlM3TkFwRmhqRnJrRXl3aXk1SEtrRDRuemxQU21vS0JNODFRblVpOVpIcV9HT2dzYUpqV05VSTE1TFZOSG5pOE1SYTRHR3FJdXpZbzF4Mk5UUkpud9IBowFBVV95cUxNOWswQy1ldkFrekRxemlGNXQwZmtWeDE1NlB0YXQxdlFfeDJZNjd0cXRYWC1YWC1yTVM3T2ViNmQ1XzlwdXJ4anlXQ1gwVS1fLXAzc0RMaWo5RXdrX19DcE94X2xNT0Iwb0J2S3VRRUFwN3hscGp6R1NnS2FZQjcwaVJlN2tIUU92WUFEVWtZUGxNZ0tzTWRMeVljSVdIN3FtNDI0?oc=5",
+          "summary": "Recolección de residuos durante las fiestas La Pirámide",
+          "published": "2026-12-23T15:05:36+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -78,7 +78,7 @@
           "title": "Concepción del Uruguay: se esperan tormentas y lluvias durante la jornada",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYW51aEJ4VkJSNkpLcjY1bXpqTC1ZOFBocFdOemFtSFRDcm5YT0w4MXNXYVVBRWlOMjUyd1RkN2gyM21CNGZENVVHQ1pDUDRSeWdlMkJManFUd0d1YmxVMVhLd3hLMHByRWM4aGluekp3OTl2WS1ieFlDblpzbGozUXh0aUgxYkxCNW8yS1lGTzljOWpGOHJlVTBBVjJGWm5Vb2huY0NScXE1ZDlscWtjbjNubEkwUGZLWVMweUdpdW9DWGZL0gHKAUFVX3lxTE9yMGxrNnl3ZWRveVc0M2xlUjN2cGt0UW1KSmlJeTUteVliY1N2aDRzTm1oU0RwdnI4VUpjNFR1TGJQNEtSSWRuUkhHdkpySXpQVWlmVFlCekxYSm42dGhGU0RDTGN3N3o5ZmJIT3MxWFJfMVpVSWZCODRFZTE5WlkwVFdQc3hLQTg0NkN1dkZXVzlnblZhOXlIS0U2eDE5aE9QTDFDX05jem1ucy12X2I2Zy1DT2h1NUpkZ2Jqa3RNR1drN0FHOFBpN1E?oc=5",
           "summary": "Concepción del Uruguay: se esperan tormentas y lluvias durante la jornada La Pirámide",
-          "published": "2026-12-23T13:10:18+00:00",
+          "published": "2026-12-23T14:07:44+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -95,10 +95,10 @@
       "homepage": "https://www.r2820.com/",
       "items": [
         {
-          "title": "Temporal en Gualeguay y Larroque: techos volados, árboles caídos y cortes de luz",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHllQnhFbGFubHlfYjZMWEl5ZnhDal9nUTN1dWxOcmhjN0lISlJUSFk1WXBlMVc3MHVvQ0lZWU8tQVpjY2dhTEZidUtKM0ZDajVYVUJ5a3JoXzdYTllwR3U2aU12aFlkT0Fzdm1DNXJTRUVYOW1CbWxKeHBHQ2hnbjNneWNIamVvbkZCUnZiNmJPeDJlY0ZUWXB1YUVfQTZhMWNkaGR1bTdwS081aUJiNERhSmlVbHQ3eEp6eDYtM1VVMm5RTXfSAcsBQVVfeXFMTzRBSjNwSm9NajhESF9qZkE3WDloQ2pQQUUyVHNieGxjZjUwdkZSYnpCaE5OLU1hWS1HcFFZaF9tOTdhSWQzSnVpbnZuVERqQzRmQXhaNEJZRkhvaWdyOFhzWGZnQ1BiblA5cnhrWUpKS0gtRVpXNzdzRGtNbG9QaUdrV05tdkJLTHJwQlR0OE9zZkRVNU9sUGYzSVpJZ3RDRzE2SUtDeFNFQ1RfYkZjVzBrWldZd0FBS09IazJwSDkwcmJMX3NMUmlIdGM?oc=5",
-          "summary": "Temporal en Gualeguay y Larroque: techos volados, árboles caídos y cortes de luz R2820",
-          "published": "2026-12-22T13:09:29+00:00",
+          "title": "La autopsia no halló signos de violencia en la mujer encontrada en el río",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaXJSbW1aZWh0b2lsb09ET2hKMTlRSTI4ZFZGaXBRb0xXSVJpNmVvRWhoUlM2VDJOOHR1dm9wV0ZtRndqMTI5RHduamtNNzh0UERXUUViOVVEUC1fYXptemJLVkVrMGZ0ZUt5bHoxRFNQNnlZWENzSmY5cDN2LUxzZlpnZXlNV0xWRGpoNklXc2VWLXMySjlwVG51cE91eTA3TmpjMHo1WE9Ga0t6VU9XYVpPT1Z6aVVseWFWczZuQdIBxAFBVV95cUxOUUR4WlY0endOY0tyakRSVFhnZkNZSTNFOEh0SzI2UmVhT19LeDVVcXk5NVJ0MDlzeDB6YWZWQTQxcWhUS2RvVVRaVlZFOTZLYnJtdFh2enF3Y1ZlbmdsRXY2cDd0enN6b1lEcFFlcFNNSTVRbmJWSnlHMG5oUVdGRHVzQTFQWlRYZUR0N2NYeHJZYVNvWGhKRVFJdVNTaW0xbnBfSHFIVlNCQzZzSHBmNUhpdWF6ZkQzRlR5cHVJNDZSSHJj?oc=5",
+          "summary": "La autopsia no halló signos de violencia en la mujer encontrada en el río R2820",
+          "published": "2026-12-22T20:14:39+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -106,10 +106,10 @@
           "source_image": "https://www.r2820.com/images/custom/logo-social.jpg?_v=v3-45"
         },
         {
-          "title": "La autopsia no halló signos de violencia en la mujer encontrada en el río",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaXJSbW1aZWh0b2lsb09ET2hKMTlRSTI4ZFZGaXBRb0xXSVJpNmVvRWhoUlM2VDJOOHR1dm9wV0ZtRndqMTI5RHduamtNNzh0UERXUUViOVVEUC1fYXptemJLVkVrMGZ0ZUt5bHoxRFNQNnlZWENzSmY5cDN2LUxzZlpnZXlNV0xWRGpoNklXc2VWLXMySjlwVG51cE91eTA3TmpjMHo1WE9Ga0t6VU9XYVpPT1Z6aVVseWFWczZuQdIBxAFBVV95cUxOUUR4WlY0endOY0tyakRSVFhnZkNZSTNFOEh0SzI2UmVhT19LeDVVcXk5NVJ0MDlzeDB6YWZWQTQxcWhUS2RvVVRaVlZFOTZLYnJtdFh2enF3Y1ZlbmdsRXY2cDd0enN6b1lEcFFlcFNNSTVRbmJWSnlHMG5oUVdGRHVzQTFQWlRYZUR0N2NYeHJZYVNvWGhKRVFJdVNTaW0xbnBfSHFIVlNCQzZzSHBmNUhpdWF6ZkQzRlR5cHVJNDZSSHJj?oc=5",
-          "summary": "La autopsia no halló signos de violencia en la mujer encontrada en el río R2820",
-          "published": "2026-12-22T20:14:39+00:00",
+          "title": "El Gualeguaychú crece y la Boca podría quedar a 10 cm del alerta",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa05zMUpNQlZYalpXT2ZoS1JqcnkyazVBT1JsQWhpeVhUM2VlZG9QQ2lGLUtWX0lNOG9MN0NjOHBwZHBuS0NyUllTX0hBWEQzdjNjMW9MTTNLcnpPcVMtZEEzVXA3VVZ0cXljeS1UTGNEc19qSTU0SUw5OVVNZ2NZLVgtRTNwajdjbGJpOVJHT19EejNVYjNEeEstLVFOOVVtWG1ibkFaWHFXai1aaXNWejJkY9IBuAFBVV95cUxPSFhoOEduZWRydzBVTlJwMl90YWtsMkk5dFhfQlRhTE41TUNiUnoxYng3LVhwX3RJRm1aZzNoY05ncXlPdXNoUHE0d0dHMFUydlltd0k3UnJ6OHpPNHhrNkJrOC15MWUxUVRCdGJabzFUUlN0OEhaVGhKOGF3Tm5BenoyVklYZW1SbERLdHd2N0diS0FSVzdPYTBpWTl0d2p6ZmVjVHdDNE9KZzQ3Q1lFVXpEcEFGSldB?oc=5",
+          "summary": "El Gualeguaychú crece y la Boca podría quedar a 10 cm del alerta R2820",
+          "published": "2026-12-22T20:59:40+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -126,10 +126,10 @@
       "homepage": "https://www.elonce.com/",
       "items": [
         {
-          "title": "Sigue la inestabilidad: rigen alertas, prevén hasta 180 mm de lluvia y fuertes ráfagas - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcWJjWDFKRnhlRXlOcmNUOFNhbWNUQndZRUc0WUFHeXl4a1R2dWhlSUZjbHdhSWdhazVxR1lPMnlqZWVOVGdsLWpEanRGZTZXb05ESUE4TlNhS0Z1MDEwcTU1TW9WMUg1QURWbGNVM09rSS1CMUpueEwwV2VyQU9JVEdITk1pbEw2M3hFYmtLbXJqYlJVaVIyNTdqZWZFTDTSAZgBQVVfeXFMTWVGN1VGMTMwS1RUODVqWG45RFpQZmlwTlppWmhMV3J3LUVIOGRTSXFFVXRpbDZrcUtwdkFTdVZndTJNcDJKQlE2aERVS0JBWC1VMTlNMFNPUXhtY1o5X1RGd3VVc1VaVDN4LU83SFcxSDQ5YWJOZjNZSGtjbHFrM21SakF5X2tFd2Zfb2JzRUMycDJOdGtJM0U?oc=5",
-          "summary": "Sigue la inestabilidad: rigen alertas, prevén hasta 180 mm de lluvia y fuertes ráfagas Elonce.com",
-          "published": "2026-12-23T12:36:09+00:00",
+          "title": "Consecuencias del temporal en Paraná: se formó un socavón sobre un puente de avenida Churruarín - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORmVTWG94SWh2TDhsTnVXYVlROU5wLVBqOWUyZ1M3UEd6LTVBRGtCcDEwQm1DTl90cnc3ZTlBRnpTMnJUZGNxaV9OUHJqdktxdHpIOHVnNk14bUZ2TFlJbFh6WVVCZWs1TTNiY1JzNUhoZW9XREdPMUd4d3R2bVdKZC1iWDlpU09hTWFsVE8taTN4UmtDSUg5NFBNX0lGVmZIXzRQa3pIVnI1dmJ6WnRjRTlMSlZRQ1V0dFB1TzRQeUJPaC1tdHNV0gHDAUFVX3lxTE96b09Vek9NN21sMFhSaVo4b1UtRTFmeHJOT3ZtckZGMXY0aWtZZmVpemZVRUJabEI1b19IbEluRkpwLWhrZ1lDNS1lY1NtanNCREt6Tzc5dk9BYmNmQTV2Uk1YVTk4N2t1Yk9tSGhlVGlzY0dtYjVpQkhPU1dWNlZoa1V2TjR4LTVqRU5XY0VqRF80VHc0Mm52ZWtLMUs0bDJHU2I1ZHZMMFN2cmlfcDcxWVREUFI4T2MxckJ1Z1Z1Rm9haw?oc=5",
+          "summary": "Consecuencias del temporal en Paraná: se formó un socavón sobre un puente de avenida Churruarín Elonce.com",
+          "published": "2026-12-23T17:33:10+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -137,10 +137,10 @@
           "source_image": "https://www.elonce.com/galeria/sitio/marca-de-agua4-jpg.jpg"
         },
         {
-          "title": "Tras el temporal, la planta potabilizadora volvió a funcionar al 99%: el servicio comenzará a normalizarse esta noche - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcks5MmFLS0FwZzcxTS1aQ0piQ1RTXzRtdlp2NzNBeFM3REpDeFh4c2V2UWJKN1FZbFhWc215d1R6X2FDTTBQRmpOV2ZEWC1udzZUOExEM09LYS1KTHRtanpiMk9OUUdlMVZsREtsaDFoS3BYX2tJTENFVkg2WHhPOHJJblZHZHdHSXE0S0NHdGxCdFR5aHBwQzlheDhIcmh4X3M2TmhpZHpSaFpTYlNB0gGrAUFVX3lxTE4tX2w1TjV0Rzh4Ty1QS1BvbVF6Z0kwaGhxZ0pXOFBTc09oM2ZEZnpPMkN5cFF0X2FVTkd0bmdscEVkY0NXREc1T19xcjNGZWRXNXB1dFVTeDNHRi1zS3ZoX1BPa0N2UHVCdFNtRks2azU3TFFVdGZsekFDaDVfVFZyNVBQV0NBZklXbUpPeTJfLURVckV0UHc4SkdZSks2QTJSX0pWaEs0cG4wdw?oc=5",
-          "summary": "Tras el temporal, la planta potabilizadora volvió a funcionar al 99%: el servicio comenzará a normalizarse esta noche Elonce.com",
-          "published": "2026-12-22T20:40:13+00:00",
+          "title": "Sigue la inestabilidad: rigen alertas, prevén hasta 180 mm de lluvia y fuertes ráfagas - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcWJjWDFKRnhlRXlOcmNUOFNhbWNUQndZRUc0WUFHeXl4a1R2dWhlSUZjbHdhSWdhazVxR1lPMnlqZWVOVGdsLWpEanRGZTZXb05ESUE4TlNhS0Z1MDEwcTU1TW9WMUg1QURWbGNVM09rSS1CMUpueEwwV2VyQU9JVEdITk1pbEw2M3hFYmtLbXJqYlJVaVIyNTdqZWZFTDTSAZgBQVVfeXFMTWVGN1VGMTMwS1RUODVqWG45RFpQZmlwTlppWmhMV3J3LUVIOGRTSXFFVXRpbDZrcUtwdkFTdVZndTJNcDJKQlE2aERVS0JBWC1VMTlNMFNPUXhtY1o5X1RGd3VVc1VaVDN4LU83SFcxSDQ5YWJOZjNZSGtjbHFrM21SakF5X2tFd2Zfb2JzRUMycDJOdGtJM0U?oc=5",
+          "summary": "Sigue la inestabilidad: rigen alertas, prevén hasta 180 mm de lluvia y fuertes ráfagas Elonce.com",
+          "published": "2026-12-23T12:36:09+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -157,25 +157,25 @@
       "homepage": "https://www.pagina12.com.ar/",
       "items": [
         {
-          "title": "Acuerdo con Estados Unidos: 136 obligaciones para la Argentina, 8 para Washington - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa1d5d2JnV3BsVWJXbC1VcEtCTTROcW1zOG9OdWptdmtFZXp2WTVzTUZJWlBYR2k1dk51QXlfTEJsLWpOa2ZIaU01QWVrVElrbXBHT2o1SkJxWnRiSHROY1B5eUU2SVdsdDEySGlWN1RkVmZyREh0V2RoVmJZaG9PdklOeWtLaHdMZmFOTjNGNWw0eXAtNXBUNGZPM3F2eWMzM1NjVHZiaUstUUtBc0xqc3dDU0FXeFRTOHZj?oc=5",
-          "summary": "Acuerdo con Estados Unidos: 136 obligaciones para la Argentina, 8 para Washington Página|12",
-          "published": "2026-12-21T22:01:00+00:00",
+          "title": "Todas las condenas por la muerte de Maradona - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSl95anFPY0hsMmY5dFYxN3lmY21xZ3BSNEc0azlkbzE3SFkzOGVUb3ppQmg0WWtrOHdZVklpZFJlNnctaExOSng2Vmd5ZmFONklOZnhrY0MwZk0wQUZ4SG1tQXZyaHhIZGk1b2VDODZBei0wcmhnbUF1am11SGotSFR5LVlLV3BjZVlleA?oc=5",
+          "summary": "Todas las condenas por la muerte de Maradona Página|12",
+          "published": "2026-12-22T16:12:59+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=174&mxId=00000000",
+          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=175&mxId=00000000",
           "source_image": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200"
         },
         {
-          "title": "Así es el proyecto de la Casa Rosada para destruir la Marina Mercante Nacional - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcHY4b0JadUFtOWZvbW5odVJuMU1CT09iZjJVNVJKa1JPWFNpSDBFYjlIa3VONHZjdnE3WEg1TGZKekNjdnM0V1FoWXN5LXZnMXhDMk4wOHpIc2FjR2FPUzF0blJ1a2ZVRlA4M0FMVDBieUUzVVJidFRHWTROcTNhenR1dEJoV0dVbmU5Y2pmRFVraUptZU1JbVpHeEk3UlJybGc5c3lyWkNOdjR0anYwWkFGalBLNzJKQ1E?oc=5",
-          "summary": "Así es el proyecto de la Casa Rosada para destruir la Marina Mercante Nacional Página|12",
-          "published": "2026-12-22T17:08:29+00:00",
+          "title": "Murió Clint Eastwood, actor y director legendario de Hollywood - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWkFUWXlpbEZERDFYQk9iNVJxcTJXUV9yU1FlVU56VHlRVUkzTk9RSDQ1NFBRejJCU2FIMkx5cWFyZlNwemJJajgwYUU2aXNjUEhtaGRxSWQ0Y28tTXc5UXgwNkxLNVFjM1g1czF2eXdlU1ZOalJUSkhjeFpmcUVCX0dwbk5NNHZXMmhSeTlINnFYY0w0NXRsc0JzODNldGNTR2lJ?oc=5",
+          "summary": "Murió Clint Eastwood, actor y director legendario de Hollywood Página|12",
+          "published": "2026-12-23T10:15:12+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=174&mxId=00000000",
+          "source_logo": "https://www.pagina12.com.ar/pf/resources/favicon-v3.ico?d=175&mxId=00000000",
           "source_image": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200"
         }
       ]
