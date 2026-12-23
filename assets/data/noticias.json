@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:13:13.213100+00:00",
+  "updated_at": "2026-12-23T14:52:48.295780+00:00",
   "status": "partial",
   "description": "Titulares y enlaces; el contenido completo permanece en el medio original.",
   "groups": [
@@ -53,17 +53,6 @@
       "homepage": "https://www.lapiramide.net/",
       "items": [
         {
-          "title": "La Provincia trabaja junto a los municipios para atender las consecuencias del temporal",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQXlSeDlXY1RPUjBhR3p0LUk4UlM2cFFnZTBsWXE4V255RGw5NUlRdGctYzdkeXN0b2h3T1pCWTB1S3V4Tm9vVU5jdzNfT1B3UEdHYU53bFJuR0p4Zm5lYXZ4eFhsVFZBcHlMMF9fWEFTZWNWQk05TVc4WTNNRWpjeHpiSmNjQ1U2bDNVMW9NUklQVVZjM1RaUTdDOGJTcEx6ajhGanpKNWxub2p6aEhRUS1BcTdIS3JVRm5Md2pZamppSTdkMlBacTd0LUVLanhCQzVfN2QtVzDSAd4BQVVfeXFMTWI2bzAtNE1rZ1IzVXR6MlRra3FoY08zUnExMVVUY0xxMHNQZ3FUOVNBVWxwMDh4MjFMOXJuTFQxTF9Dd0w0cS1relY3bllmakJscEppVWlzRWc2QlBrQ29jc3N4SDc3YjdWemI2bWJ6N080WFh1XzIzTWdMR1NSRzNpekJ0bDgyMk9RUGFZbjdHUXMzQWY1RnI4VE1vdElNejNXa2pPWjFfMkVoVHBDcDd0SEs0bGNkN21Ncnl2UlJxbzlkRTlBeUxyZ3VTRE1hS0tYbUFsRUgzU1pvemlR?oc=5",
-          "summary": "La Provincia trabaja junto a los municipios para atender las consecuencias del temporal La Pirámide",
-          "published": "2026-12-22T13:54:25+00:00",
-          "source": "La Pirámide",
-          "source_url": "https://www.lapiramide.net/",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.lapiramide.net/images/custom/favicon/favicon.ico?_v=v3-27",
-          "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
-        },
-        {
           "title": "La tormenta provocó destrozos en el Club Parque Sur",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVV9Td0s5VXZ0V3dtTzB2NlJpSFVKLWNaS2ZHSWNkanRjXzJsSXZKRUxPQ0tBWjl2dnNNcXZ2TUVrNjB5MV8tcEVFZUEyT3l6cDB2ZmxjQ0NJYklSdy13OHJETVk1M1N3TWRlVlRpbVI0Q3VZMF9kWEJORk9PTEticnZVdERXa0MyQXI3OUdmLUtESVRKUHZPb1R6QjFqbDN6NkxzT0RDdWjSAa4BQVVfeXFMTUQwUnVaRm4tOFdnZ1JaQmFvZE1IcXBZd0pxT0RmQk8wUldZdDg2ZkhOM1p5eGktNXFhc3dCUHlJWk1QYlJ1UDBOMWhHeW5LbmhLSEpldU9KdGZ0RmtnU1VDRWdFdUY3ejNiSUNycDFNNWpQdWgzQzNDNWI3WHc4cVBGX1c5dW5zX0RCMTBjN3g1QktXWFJuaU5VR0lwbVhzcnZ0eFRCd0pGM1E3MjBR?oc=5",
           "summary": "La tormenta provocó destrozos en el Club Parque Sur La Pirámide",
@@ -75,10 +64,21 @@
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         },
         {
-          "title": "Polémica por el uso de pirotecnia en Concepción del Uruguay: cuestionan los controles municipales",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM3ZpOGoyRTBSdW1MX2dlVjBxWHhscEZ0XzM4TUs0LWNYXzZ1YVBTRXRSTXRFNWc4TEdkQzg5Nzg2cnd1VEJSbE1hMEh5R0hWRHZ0YVNhbmpRajZHZ0xLM3laM2I3N0RjOThfc0dFSXBrUEVINEhFMDBJVHQtbUdPY3p1ZXhoSnYxU0ZsMW9lcGFqUjhsQ0UzelowbW0xcGZYb3pOYTNJb0tFUGFTaU9iclhtQ1VlUmZ1TVlXOTh1NTA5UXhsck0xNDdBYUJOV0JpaFlLUjlQNmJJaWNfNkZsNjFrb0zSAeoBQVVfeXFMUDdlSFdCYTVRS3NrNmdmS2l3UktMckFydDZocU10dVJBWUJFNG1QOG0wd24yWTJJNjNScnI2eE9wOUtPeWFCRk5XN0M1NFJkT3BnYTd3djhFNnZUTk82YzZjbjFRQzROQ1JpZ3g1bU9ZUm50OEUwMEdlOUl6NW1CdkNWYkxsdEhaeDFfaUlJZFhzZjFxNWVwczFYQzh2djBUTGY1Mkd1MTdLVTdGVGdrNEVSRDk1XzRnbXpNd29GaERkU3g5TE8yN01mWlo2MUxaMk02UU1lUkhtWWZmT1I3anRhbDdJNXI5UTdR?oc=5",
-          "summary": "Polémica por el uso de pirotecnia en Concepción del Uruguay: cuestionan los controles municipales La Pirámide",
-          "published": "2026-12-23T00:07:47+00:00",
+          "title": "A 95 años de la habilitación del Policlínico Regional del Litoral “Justo José de Urquiza” (1931-2005)",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUnNId3dFaEZKaWloeUl4WDRVbjZoS211LXllUXdWTUdYVk02OThOSUkzTlpiblNIanYwXy1UMTZCYzQ2eXhfVVlPMEVndUk5cTNMWEhIREdVMG1iV19XWHAtczhLbnlWd28tNHVQSXJOc3dyX1FWbkJKNkl3WlpkN1lNb1NJQ2tlamxCMmNMc2E0ZFhsMjFFTFlmR1lrakRWY3kxeWJiMHZrNk0taFJ0QjdveGUtckhkTnRwTC00MDNORXNTVkY5RXNremw1YU1qRkpoc3VRVUxYSHpWNnFFdThfTElRUdIB6wFBVV95cUxPUi1IQnJpVnlpQmowbjZQek40c2JfeWIxZEsxZDJWWVdjT1dxbHNnU3hoN0N1UnVTcUlzeTVTUDc3Q2JFNllUa1ZYRWVoSmRheE5RV1drVEMtYkxjV2FFaEJBN2tuVlk0djFENHVvZnVTUUtzbnB5aVZwLXFQdDdzUVkzZ2FXdVlQc2dKTUx1eGNWZDlyOUh3bmZyNFg2ZUtLUm5YdURMY21nam9ucjVuWTluUEZrdktqb210VE5fbkRIOHl6SEV3b1J2Q20tZ3BNRnk0cXBDN21zZGpfNlFORDNZdk16NmJMMV84?oc=5",
+          "summary": "A 95 años de la habilitación del Policlínico Regional del Litoral “Justo José de Urquiza” (1931-2005) La Pirámide",
+          "published": "2026-12-22T19:50:50+00:00",
+          "source": "La Pirámide",
+          "source_url": "https://www.lapiramide.net/",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "source_logo": "https://www.lapiramide.net/images/custom/favicon/favicon.ico?_v=v3-27",
+          "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
+        },
+        {
+          "title": "Concepción del Uruguay: se esperan tormentas y lluvias durante la jornada",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYW51aEJ4VkJSNkpLcjY1bXpqTC1ZOFBocFdOemFtSFRDcm5YT0w4MXNXYVVBRWlOMjUyd1RkN2gyM21CNGZENVVHQ1pDUDRSeWdlMkJManFUd0d1YmxVMVhLd3hLMHByRWM4aGluekp3OTl2WS1ieFlDblpzbGozUXh0aUgxYkxCNW8yS1lGTzljOWpGOHJlVTBBVjJGWm5Vb2huY0NScXE1ZDlscWtjbjNubEkwUGZLWVMweUdpdW9DWGZL0gHKAUFVX3lxTE9yMGxrNnl3ZWRveVc0M2xlUjN2cGt0UW1KSmlJeTUteVliY1N2aDRzTm1oU0RwdnI4VUpjNFR1TGJQNEtSSWRuUkhHdkpySXpQVWlmVFlCekxYSm42dGhGU0RDTGN3N3o5ZmJIT3MxWFJfMVpVSWZCODRFZTE5WlkwVFdQc3hLQTg0NkN1dkZXVzlnblZhOXlIS0U2eDE5aE9QTDFDX05jem1ucy12X2I2Zy1DT2h1NUpkZ2Jqa3RNR1drN0FHOFBpN1E?oc=5",
+          "summary": "Concepción del Uruguay: se esperan tormentas y lluvias durante la jornada La Pirámide",
+          "published": "2026-12-23T13:10:18+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -106,10 +106,10 @@
           "source_image": "https://www.r2820.com/images/custom/logo-social.jpg?_v=v3-45"
         },
         {
-          "title": "Detuvieron a un acusado de abuso sexual que llevaba cinco años prófugo",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc0hEMEY1YUJRWVI5OUhqSEFXYTFQRGlGVU5aVUpNU015d0VnbXNPelRTZGRIWlU1cl9tUXNpRG1QUlFrZVNzaFA5YWFOWG5BZ1FTY2g1SmJnR05FSGx5MF9tdkxtN0c2MXRfb2NnVkJPSXdMWjUzWHdQSTZKX3dCTnIzT3U3OEdQSVBpNEhyUE5aZlFhdnFUNUpFR0NSekZ0bHlvWlRLQnR5MHVvOUpaN0E0dGRTR3ViQndJ0gHAAUFVX3lxTE9hVFpqbWIxUk1DUmZjWFpDTFgxZmxLRWFzaWwzcGc0dW9RTEpZRlBCX2tzRURVNllKd2JETFdmenJKaENqcEhIYTRWd1h3eXpiMUQwbWVrWU1OVURvZmhENDlNejJiTUpjRWxpVElkZ0tMSFpibHl6S1J3RXJ6S0FfbW44ZkFHaXpvaWNYY29rR2s4dHNfaGpnZ0JUZFdNTS1rZXVqWm1Qc0xvNkd3MFJYMFVLOUpwSkZ2aWdyWTZNeg?oc=5",
-          "summary": "Detuvieron a un acusado de abuso sexual que llevaba cinco años prófugo R2820",
-          "published": "2026-12-22T20:02:35+00:00",
+          "title": "La autopsia no halló signos de violencia en la mujer encontrada en el río",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaXJSbW1aZWh0b2lsb09ET2hKMTlRSTI4ZFZGaXBRb0xXSVJpNmVvRWhoUlM2VDJOOHR1dm9wV0ZtRndqMTI5RHduamtNNzh0UERXUUViOVVEUC1fYXptemJLVkVrMGZ0ZUt5bHoxRFNQNnlZWENzSmY5cDN2LUxzZlpnZXlNV0xWRGpoNklXc2VWLXMySjlwVG51cE91eTA3TmpjMHo1WE9Ga0t6VU9XYVpPT1Z6aVVseWFWczZuQdIBxAFBVV95cUxOUUR4WlY0endOY0tyakRSVFhnZkNZSTNFOEh0SzI2UmVhT19LeDVVcXk5NVJ0MDlzeDB6YWZWQTQxcWhUS2RvVVRaVlZFOTZLYnJtdFh2enF3Y1ZlbmdsRXY2cDd0enN6b1lEcFFlcFNNSTVRbmJWSnlHMG5oUVdGRHVzQTFQWlRYZUR0N2NYeHJZYVNvWGhKRVFJdVNTaW0xbnBfSHFIVlNCQzZzSHBmNUhpdWF6ZkQzRlR5cHVJNDZSSHJj?oc=5",
+          "summary": "La autopsia no halló signos de violencia en la mujer encontrada en el río R2820",
+          "published": "2026-12-22T20:14:39+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -126,10 +126,10 @@
       "homepage": "https://www.elonce.com/",
       "items": [
         {
-          "title": "Un árbol cayó sobre un auto con una mujer adentro durante el temporal en barrio de Paraná: “Era un río” - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV1B0YzVidDFBVk5CYkhDVzQ5V2g4UUR4TC1PQ0xqS1F6QTBxSkk5MkhxWG0xZFZKUmx0THFmNG95NmY3d2syZmxCZnVyQ3hDMFhSQ0RPU2dkTGNQQ0s2SEYtYkl6OF91WWJrSldGLU5Ed2pUZVVLbFJRazlmd3ZOME1qcU9nVjQzeWlkTHNRNkVCZURPR0FsTFA5d1RfVTY3U3JoSkpWWG5Kd1o3WDBlUGpZTUVlLWdmNXI4dmtuVVlMSnFMeG1lc09IUy1JSW_SAcsBQVVfeXFMTjhrblIyYjFRaGRySmJ4Ql95bExhTjZQVXV5ZnVnQXlnUFN0VGh1YnNucElsTjFYQlFlSUNCUjNRbF9iU1ZjcW5WRVAweTFzQnk4ZHFaamtuX2gwN0JFd1E4VURjTlFfaHRROGNTOHFGX2x0UnZIanpFOGxQcmo0eFQ4M1pvWk0zMko3SldfR2gzRTRkNFVmeTJYSGVrektXYzd2ck1vd3IxZDAwQVg4aGVrTGNEUGc3NDZ1ZzBiZ0lraWxkUGV4cEpXSnc?oc=5",
-          "summary": "Un árbol cayó sobre un auto con una mujer adentro durante el temporal en barrio de Paraná: “Era un río” Elonce.com",
-          "published": "2026-12-22T18:12:34+00:00",
+          "title": "Sigue la inestabilidad: rigen alertas, prevén hasta 180 mm de lluvia y fuertes ráfagas - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcWJjWDFKRnhlRXlOcmNUOFNhbWNUQndZRUc0WUFHeXl4a1R2dWhlSUZjbHdhSWdhazVxR1lPMnlqZWVOVGdsLWpEanRGZTZXb05ESUE4TlNhS0Z1MDEwcTU1TW9WMUg1QURWbGNVM09rSS1CMUpueEwwV2VyQU9JVEdITk1pbEw2M3hFYmtLbXJqYlJVaVIyNTdqZWZFTDTSAZgBQVVfeXFMTWVGN1VGMTMwS1RUODVqWG45RFpQZmlwTlppWmhMV3J3LUVIOGRTSXFFVXRpbDZrcUtwdkFTdVZndTJNcDJKQlE2aERVS0JBWC1VMTlNMFNPUXhtY1o5X1RGd3VVc1VaVDN4LU83SFcxSDQ5YWJOZjNZSGtjbHFrM21SakF5X2tFd2Zfb2JzRUMycDJOdGtJM0U?oc=5",
+          "summary": "Sigue la inestabilidad: rigen alertas, prevén hasta 180 mm de lluvia y fuertes ráfagas Elonce.com",
+          "published": "2026-12-23T12:36:09+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -168,10 +168,10 @@
           "source_image": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200"
         },
         {
-          "title": "Por ahora, la Argentina sigue siendo un país soberano - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMlVzbTRFTWVzRUYydnJLMHgzaVpBSWcwdl9td2FLa1dsck1lSEp4UXlPbV9XR0NYUnVqTjFlVHZFZml3VEVsUzMwMWo3M3Zta1U5Tjl3dEtjNE1MNEtXX3cwNGpUR2xPY0xBcXNjUmIwSHdBWnFMZ0R1S1U0WnhWRjU3R1YzeUlMUFl5R2tHRUROZE5qYmpB?oc=5",
-          "summary": "Por ahora, la Argentina sigue siendo un país soberano Página|12",
-          "published": "2026-12-23T02:00:49+00:00",
+          "title": "Así es el proyecto de la Casa Rosada para destruir la Marina Mercante Nacional - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcHY4b0JadUFtOWZvbW5odVJuMU1CT09iZjJVNVJKa1JPWFNpSDBFYjlIa3VONHZjdnE3WEg1TGZKekNjdnM0V1FoWXN5LXZnMXhDMk4wOHpIc2FjR2FPUzF0blJ1a2ZVRlA4M0FMVDBieUUzVVJidFRHWTROcTNhenR1dEJoV0dVbmU5Y2pmRFVraUptZU1JbVpHeEk3UlJybGc5c3lyWkNOdjR0anYwWkFGalBLNzJKQ1E?oc=5",
+          "summary": "Así es el proyecto de la Casa Rosada para destruir la Marina Mercante Nacional Página|12",
+          "published": "2026-12-22T17:08:29+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
