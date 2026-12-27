@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:44:09.131721+00:00",
+  "updated_at": "2026-12-27T23:54:03.373733+00:00",
   "status": "partial",
   "description": "Titulares y enlaces; el contenido completo permanece en el medio original.",
   "groups": [
@@ -53,6 +53,17 @@
       "homepage": "https://www.lapiramide.net/",
       "items": [
         {
+          "title": "Noticias de Concepción del Uruguay",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9YT3ZyZDZ1R3pyb1hPVXNFdFpzdld5V2R5T3RLZjVJZ2NQaVhGYUhKQVZTLXJKX19MWWw1X2d0S0k?oc=5",
+          "summary": "Noticias de Concepción del Uruguay La Pirámide",
+          "published": "2018-11-21T23:16:58+00:00",
+          "source": "La Pirámide",
+          "source_url": "https://www.lapiramide.net/",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "source_logo": "https://www.lapiramide.net/images/custom/favicon/favicon.ico?_v=v3-27",
+          "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
+        },
+        {
           "title": "Aclararon que el robo de dinero no pertenecía a la Comisión de Carnaval",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0ttemNpckU2NWlaS2hjZWp0a2RNcE5lVFlnbXZzSFNOTW9ZWGFRcGlJTTNOcFdINmxsMHZKdjZZNkdTSGl6UGtST3Q1RS1GZm12azJmMTlNaXdCbWZSLW1iVEZSUFhtemhfNEJFbFhwRy1iVzIwNE96SzNiRzRtV2I5dmZaMUlTaW9UbklnVDdKWUFKVmhGeG94VTVYX0RQNF9ZRHl3VXVrZkdrSldLU005dW80enBJUk1tbXU4Sl93LVHSAcgBQVVfeXFMTUJ2UkdhQnduSWhLdTlOSUNpQWxuWGNsc2VlOE9rc3gzSjdmczVlSXF6U2Q3OEtKVVYzLWhYcWlvZFFwQ0JtWDNGR0FLZXhoZ0sxMmswcTdSLV9KM0VZS3FnakYtOHhRelc4NjdtUW5DRmwxdWtOY3BFN1BaYXdqT0M2b2pvMExiSDBGbXlwNk91ZGg3U1RlRGVlODNabERHb052d2ZoTDllM21XYWoyeUloOVA3dDJUc082OGhncGZ5alRZcy1id0Q?oc=5",
           "summary": "Aclararon que el robo de dinero no pertenecía a la Comisión de Carnaval La Pirámide",
@@ -64,21 +75,10 @@
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         },
         {
-          "title": "Aníbal Steren propone crear una junta vecinal en cada barrio de Concepción del Uruguay",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRjlQNUpsN2ZKeGE3c2pEU0ozUHFpajFLb0VUd0oyNTZmc0tzeHNBbFVaWGNLS0I0X0UyM0NQZkNLZjJ6ZmgxTGlvMWtGakdJVHJkckd5V29YRWFWOFVrMDh2S0tfLUNYWFBoOE9WZG9DVUwyY2I5eUpod1dla1NjTWxpLVpxRmVlOEpncWVPY2lYV0lpWF9OZFAzZ3Z1VmVWNkdzZm9RTU04ZzRFUXpSYWwxVTcxOTBYMGVSdlJrMFl1UG10ZWJmdVpYRkx3alRhUktHX2Z1Y9IB3AFBVV95cUxNQW5rSGZWREVmVXg4RnF3akhmRExMMWx5VEQtZk96T2t2NXlLdndnT2VfN1NWdFA0NEVLTmZ6X0s1TzdQQkRldmpfRzd6RWdaX0RxWHVYSXdyRXI2c091aE5zcXl0N3ZCMHFleVVYNWZnMlVtdDhfX2NqNjU0QnZ0VVVWUEs2dkx1TGVxb0hzM3BMTUdCN21IRnV2TzY1UjdNX3BUU3hmT1ctMm1FVUxzMkxWeWQwY3Q3YWFlU3JJdHpIZW92N2ZJdDZkRndRMXNXSXF4a25scExCekx0?oc=5",
-          "summary": "Aníbal Steren propone crear una junta vecinal en cada barrio de Concepción del Uruguay La Pirámide",
-          "published": "2026-12-23T13:33:56+00:00",
-          "source": "La Pirámide",
-          "source_url": "https://www.lapiramide.net/",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.lapiramide.net/images/custom/favicon/favicon.ico?_v=v3-27",
-          "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
-        },
-        {
-          "title": "Las cenizas de Luis Landriscina estarán este domingo en Entre Ríos",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU1l6WmZWSFFyZGM2aFlVdnhlbU85ZzhVbzFzLUtTSXZJMFZNOWFrVzBra2NsdlplbGIzaHVoZXI3LTVkVmJtdVE1QzdJVVU5UFFPNVFkMWJMaF9yOG5yS1JId2FpNkVzS1VXcnFITmE4dnAyX0dlRG1paWgtU3h5TV80YnhrY2V4dWxQTkRscG55SFZYNHFwVjIxQ28xWWVWdmp5N1NjcVBWRzBTaTh2WjQyNHliOThTc1NaY9IBwgFBVV95cUxOOUw5aDlLdDZXRF9kaXVBNDQxVEhpR05vV1E4N2NpN2p5YmN2aWI3TzRvdUVlWFNRblFzU0VpZGdYR3NHTE9xcTcxTkI1UERmYUhJTTlPeDBEak1zaWpXZzFLLWQ3a20xVnZRdmhTcnpTM3UxR3NnQjNyakdJR0lOWFVMM2hydHdKZVlHTERYc1pCNDlzTHA5VzJVM0J3N1hFZV9EUFZYZWttRnU1bzNWMFc4c25TQVhpUnZXampyMVJvUQ?oc=5",
-          "summary": "Las cenizas de Luis Landriscina estarán este domingo en Entre Ríos La Pirámide",
-          "published": "2026-12-27T17:12:04+00:00",
+          "title": "Alertan por la presencia de dos yararás en la Isla del Puerto",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVduX0t0bm9BVnNPekNUYVNnQ2FSRUdCZURiMmNidWgydTlCMkR0bjhTd01YYzE4N2JtN3lESEJsVFYxZm1wTExuRGE5VVloRGJOY1g3R1pvSkNWdHEzNEYwQ0FROEN1THlZR1NLWDBJOTZtc0czVnk5Tk5VRHNUdGc5WnFIYldwNHRqZlI0UkR2clhKcWZIeW11ZU9mYVBHWnM1WWxucnFGOTl4UzZKUHRjX3czd9IBuwFBVV95cUxQekZVM281Tzd3YzFvUHB0Sk94QlNKdF9rYkFPVVluREs4ekJHYktvYWllcmtuM3NiQ1o1NkVxc0xDWjJPOEVBbEJ5V2tzOFdOWGV5aXJ1NkNxbkRyRnQwQXdUUlJFMXdURktPRHBvdk1iT2lzQTM5aFduVEkySF8yOC1jNFpDOEdhUnR5V0VrZDV3VUpTYk0zQTN6Y3pMcnZYWUtrQVZhQ0UyejJ1dXpTa0xCbUVXU253VFRv?oc=5",
+          "summary": "Alertan por la presencia de dos yararás en la Isla del Puerto La Pirámide",
+          "published": "2026-12-27T23:00:37+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -126,10 +126,10 @@
       "homepage": "https://www.elonce.com/",
       "items": [
         {
-          "title": "Cortes de rutas en Entre Ríos: los siete puntos afectados y cuándo se reanudaría el tránsito - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVGo4MUpsZnJMM2RxWTNXZFp5Vlc2bFowU19WTjM0NUR1TF9uRmM3andHUlpIc2RQcXc2V2ZDRFhuX0p3RnlpVlM3eHNYZC1zUFFJU0pCVnJNSThZSy1NV2EweENDU0gwMnlRLVRyenZ2Z29HeUo2UThPczlpVW1zYlRITWc4WmhqMVEyRWtrTWFHVkQ3YXVaaUxMelBOYXA3RENSX0pJVTdhWFE0NzZ3RUJ2cXZ4a1kwMzk0MWRkYWtuUkQxaVHSAb8BQVVfeXFMTXd6QnBUeGlCNFRSeU5GUVROWGttRVk1VHJ1SzVPUzNwS3VrVFhPUGtkaEZ6QXFHdERIcDdHM3UyY3NQU0RTMlF6UjVZeEVteGR3c0hkTGVaSE0tLXBreWZVTmhRcUwzSmpFRGFCR1lWVWsxcG5TU3NrSWo0Tm1XaEZxZG0xRk5KRXF4S0FWMGtQbnlGSV9rdy02RzhWMVI0UnAwbV9ob0otQW52YWFYSkZiZDhQeG5FVWQyQ1F5SGc?oc=5",
-          "summary": "Cortes de rutas en Entre Ríos: los siete puntos afectados y cuándo se reanudaría el tránsito Elonce.com",
-          "published": "2026-12-26T17:25:07+00:00",
+          "title": "Del alivio térmico a una posible ciclogénesis: qué se espera para los últimos días del año - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSmRCRUJGR3JlZjNCMFRUem80ZDJCY1MxTE9NYjA0NzY3UkhIYWYydjBLbk16OW55bGV0LVRMdTR2YXZ5N080RUZwUHNGODhzMl82RWd6ekZaR3hfT3V2RG5tejJQcndqbml1cTcxdW45c2RJUHZUOHJRamtKZm5ReFBSRjRLcVBsX1NnZTU4WVNiandoVDlrbnN30gGTAUFVX3lxTE1XNHdDcEdUUkF1bm81TFRIck5seXhLYVJwOGdRYzVBQ05kTHo4MWtyaVJEVHg4azdpODNDZzBSV1htbzhTbTJJS2FrSTk1S1lycWZEaVo4QjFHNmFTeHpfdTlVaTFuNjYtM2c5Y1VPbEpvcXlZX0R1dnNVWWk3eW9LYmx4YWZzRURXZ1o2c2JJbHlubw?oc=5",
+          "summary": "Del alivio térmico a una posible ciclogénesis: qué se espera para los últimos días del año Elonce.com",
+          "published": "2026-12-27T10:07:28+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -137,10 +137,10 @@
           "source_image": "https://www.elonce.com/galeria/sitio/marca-de-agua4-jpg.jpg"
         },
         {
-          "title": "Femicidio en Entre Ríos: identificaron a la víctima, secuestraron un cuchillo y revelaron detalles del crimen - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdXdfWVdXcVlPeFVWMjdWV0JyVkFneGV3RTAzcmNmTEVjbk9yYUw3WlhlN1BfVm1lQ3VEcktJS2dCZzZwMHFqbEpYWUNTUmx4aHpGNFhzTngyTEF4UXlXR3V0Z1c4YzJlUDBfVXhIVWlkUWtPVVV6SEVNemhvd0h3T1BjM2V0U0JfWkxIWTgxR211SEF3VV85TzI2YzdER2libkEta3E3bmtnaml6WXVxNFJMTzJPc0VjSVNYM251amNUd25Ub1hzc29yZ9IBwgFBVV95cUxPb19yWDQzZUlIWkxxSG1ORkZxMjVFV2d2RmJPWUdRQ3FZWUUyU29vV1ZyWXdjeXdlUHdEMFdvWU8yNVFleXBoZ21ld1BNYjFsdFlEeDZZT3hEd01KczlZQlM5LU80cGFmWGlONTlwUG1mWEF0MHh6T01OanYxZmNNTTBxbGNtQjM1V1kzd05OdmdzX2pjMDVTWWdPTVgwaV9BR3drT1BYdXFMbzFvb3BLcHA5WE11RWptWVA3RUhlOVF4QQ?oc=5",
-          "summary": "Femicidio en Entre Ríos: identificaron a la víctima, secuestraron un cuchillo y revelaron detalles del crimen Elonce.com",
-          "published": "2026-12-26T17:48:37+00:00",
+          "title": "ARCA devolverá una cuota a monotributistas en 2027: quiénes podrán cobrarla y cuáles son los requisitos - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmM2N2c0RTd0VEFVaDI4YnptTVZfTDFxVF9TQ1ZveGRGWGdTYWdRSzBLeklTc0tOZXYxdUhUeGFrdmZ2QjhkeVZPVW9CMHYxN0UwZVQ3cjFqSlFra2ptNmdZYUxIUzlBRjIzT0lodXZKM1ZDMzEzOUZFTE11eXRyOXJIZ21iekMyWXRLNEd2b0lKcFFCZEHSAY8BQVVfeXFMTi1BWk10RVJPbjdOd1JxMnlzSmVlNEhTRWV0ODRybk9SOURPNzNmZ0I2SVU2Uk03Yk8zMEVXWF9BQ3dNVENLaXQtTjJwM2REc196dWxuZTZxNnh1NE1IaF9yeXktZURjaDF3RlhkXzl5b01GZmh3SHdwanV5dTg4UG5vLWtJREQ1NUlSSnhBdkk?oc=5",
+          "summary": "ARCA devolverá una cuota a monotributistas en 2027: quiénes podrán cobrarla y cuáles son los requisitos Elonce.com",
+          "published": "2026-12-27T15:30:10+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -157,10 +157,10 @@
       "homepage": "https://www.pagina12.com.ar/",
       "items": [
         {
-          "title": "Mentiras, verdades, contradicciones y todo lo que Milei dejó sin responder en la entrevista con Rosemblat - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQajkwNllGdUFFX19QVFUwOVR2RDM0Y01SdXVOVnZJUnIzaE9fWVlIVzVxWjhiZXdGdE40Rk1IbDNqUVkzQWc4NmhDM0xPN1VOYjhJWjFWcGRvN0dFeG9pRHBqSU5USjItMmJQVkRfR1RqcnRiWVhKZUhhT2NfbjVuS2U3T3ZhNDNQdnhuSVFwNGZub2RGQmxEYTBTTlNsZWJXUENfelZ3UXBhR01Ra3hKOFVRamgtMmNfU1VxQkEyOW9hVUxqZXp1NTktcC1kSHRWYnNMWXVFWnFqQUE?oc=5",
-          "summary": "Mentiras, verdades, contradicciones y todo lo que Milei dejó sin responder en la entrevista con Rosemblat Página|12",
-          "published": "2026-12-24T17:27:27+00:00",
+          "title": "Violento y sospechoso asalto a un investigador del Conicet que denuncia el cientificidio - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRVhZeUk2N0VlTkE4a1JlTHFfRFFDdTdIX0NmTEtFb0J6RGRPNW5SamtobW81M1JJZVl5YTlwTlBMak41YmxwMzNHS05RbWZUUDZIOXNLRUlSamUxc3czRDhyTUgwalZEU3pBNFNFSFBtNlFVUmxfaEpFcU9wcUlGMjFoLVNHcExXcWVkWnNEWVVZRm5FczNHN2R1bGF2UlU2Z2FpSkliZ05DeThZM0Q0b1hQUi1mYTljMGVXU2hWak9GaXNzb0dv?oc=5",
+          "summary": "Violento y sospechoso asalto a un investigador del Conicet que denuncia el cientificidio Página|12",
+          "published": "2026-12-26T00:48:29+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -168,10 +168,10 @@
           "source_image": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200"
         },
         {
-          "title": "Violento y sospechoso asalto a un investigador del Conicet que denuncia el cientificidio - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRVhZeUk2N0VlTkE4a1JlTHFfRFFDdTdIX0NmTEtFb0J6RGRPNW5SamtobW81M1JJZVl5YTlwTlBMak41YmxwMzNHS05RbWZUUDZIOXNLRUlSamUxc3czRDhyTUgwalZEU3pBNFNFSFBtNlFVUmxfaEpFcU9wcUlGMjFoLVNHcExXcWVkWnNEWVVZRm5FczNHN2R1bGF2UlU2Z2FpSkliZ05DeThZM0Q0b1hQUi1mYTljMGVXU2hWak9GaXNzb0dv?oc=5",
-          "summary": "Violento y sospechoso asalto a un investigador del Conicet que denuncia el cientificidio Página|12",
-          "published": "2026-12-26T00:48:29+00:00",
+          "title": "Efemérides de hoy: qué pasó un 27 de diciembre - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPblJIaUNWbjNGbVMxRDVkYk9KRjNrdTJrLTZwT3N2b3p3VFlFNmdNQ2p5eXNSRkFfendURm1WVndSMlFfM2tDNEFoaXFJNDJGa3BVb0RfTmN3M0VlV2lCVERJcEVRTDBpUzR5M2tXRl9XTFc2TUZWM2V5YWNVM3NfWXotQmlkMm1RcHRwQjZR?oc=5",
+          "summary": "Efemérides de hoy: qué pasó un 27 de diciembre Página|12",
+          "published": "2026-12-27T07:05:30+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
