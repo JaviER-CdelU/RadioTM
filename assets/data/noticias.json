@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:45:21.763759+00:00",
+  "updated_at": "2026-12-29T01:51:35.860901+00:00",
   "status": "partial",
   "description": "Titulares y enlaces; el contenido completo permanece en el medio original.",
   "groups": [
@@ -53,17 +53,6 @@
       "homepage": "https://www.lapiramide.net/",
       "items": [
         {
-          "title": "Noticias de Concepción del Uruguay",
-          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9YT3ZyZDZ1R3pyb1hPVXNFdFpzdld5V2R5T3RLZjVJZ2NQaVhGYUhKQVZTLXJKX19MWWw1X2d0S0k?oc=5",
-          "summary": "Noticias de Concepción del Uruguay La Pirámide",
-          "published": "2018-11-21T23:16:58+00:00",
-          "source": "La Pirámide",
-          "source_url": "https://www.lapiramide.net/",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.lapiramide.net/images/custom/favicon/favicon.ico?_v=v3-27",
-          "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
-        },
-        {
           "title": "El Municipio asiste a los primeros autoevacuados por la crecida del río Uruguay",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbHoxNzhlaGpXcG1HbXJrMDdhMDUyMnVYeG9yRVlHMFBsSDJFTER2NTY4N2RkOHdZdy1ad3REWDFDblZCaDFfOGVMa1hOZzRqUVFxN2U1RHlCX1E0Q3lROFNtV3dET3B5WUVyU0NULXNxLU5tcEthamRyMnE3bVl3V1ltN3VPd0s0TkhwV0MxWWdBZkotbGJYRlNLSWc5STNIeUlrNHdRWml3X2FZSDFxVkhCWXlQek9IdFhyUjRGR1BQbF9ERXZjTWluSGU0d9IB0wFBVV95cUxQbktDMEl1NEU3T3hVdENPUnh3LWRZbXdhUXJVNU9nZk5tOU0zWmJRcWk5M3lfQXZscjF5MGlsSGhpLUkzSjRWeGM4V3k3S3paNUZEWFVPQkdnVENhLTlaanU4eGxGallMeUh2Z1Qxd2RyOXBjaGp6TFpWcnBhaF96N0M5REZTQTF6Y2ktRURNRHIzaUFMUGtvVWJUY3pBSEZRMGdNUEZtZTZtV1I5RXVpbTJFZHUyUVpYQXZXakhMa0NkTXE2bWdvSkVTOTA2U2ZES0Fr?oc=5",
           "summary": "El Municipio asiste a los primeros autoevacuados por la crecida del río Uruguay La Pirámide",
@@ -84,6 +73,17 @@
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
           "source_logo": "https://www.lapiramide.net/images/custom/favicon/favicon.ico?_v=v3-27",
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
+        },
+        {
+          "title": "Más de 400 personas se inscribieron en la EMAO para el ciclo lectivo 2027",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaTRGQmROV0RRWXpkSWx4VDA3MVYzY204YmxwTTFSQlQweFVYRHZDbDR2SFNrRWVLdjQ0cFBaUGRTSThacFgwMFBHelI5eGQzNUphNThPSGFXWEJZWFZuMFBsRk1BeW5VNFoxMWZJdTJld3BsMVlpMWRKNktBdDR4VTJld09NODJ3OV9LY0R1NkZxak4yMGc2WGZBMFpkeTJwQkFVUXRXUkZNVGdidGZaeDJld2tVZFItQzRSb0lGMHRxS1hmQlHSAcsBQVVfeXFMT29vcXZzWnkzOFhFbFdVSEluMzBUSUdYRFJJb2E5Z2VwTGwtY3JQY3YzQ0xkRzJYWDhJOHNWaU1hTG03RWJLM0JlVkpIOWt1ZnE1bjBBRjVrcWhpU3JaWTBmc0hReVEtNXhwZnk2RmZKcS1SODJyLUZjVlE3WWU0QWFOUGxzR2VSbkpaeF9QVUNDbExCRGE5WmFMc3ZSZl9EMXlyMExLM1kwNW5RWmlwTk41TkhBcy03a25WcmhiSDc4Q0F5SU9veUM2dmc?oc=5",
+          "summary": "Más de 400 personas se inscribieron en la EMAO para el ciclo lectivo 2027 La Pirámide",
+          "published": "2026-12-25T18:57:42+00:00",
+          "source": "La Pirámide",
+          "source_url": "https://www.lapiramide.net/",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "source_logo": "https://www.lapiramide.net/images/custom/favicon/favicon.ico?_v=v3-27",
+          "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         }
       ]
     },
@@ -95,10 +95,10 @@
       "homepage": "https://www.r2820.com/",
       "items": [
         {
-          "title": "Homenaje a Landriscina: “Estamos festejando la mejor vida que tuvo Luis”",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS3I1LTFlQVBCbWxBdXZyS0ZGbDVOTHBXZUtIX1RVckw4U2x1RXZnRVZqZllPNjF0XzRVaGdYTTRDVmFmbEN6bnlHa3NqelZFa1lFMF9WVk1nUUF3eld6UzNLNGNVVVYzNG9WbDNUTDlRdk5MWjBCRUZyYzFuUlVOMUJORVoxWVdQbTA3STd1Tk1vbjRDN1p4bDNBVFVmUTYxMDVKc0h4YkswU3NLTGU1a292VmJ4VkpSdUHSAb8BQVVfeXFMTVdwY3pLRURqX3hJQ1VBaUVMdXpmZUdOYXEzSGhrNFBoM0Y5VGs5ZGJzcWVQb1RYZHVINlZ2MUwtWDF6ay1Jb0J5VGRvdUFBcUJjNlZJN1NqXzdjM0JMZUpfQ1RGcnVuU2tvQncySjJuR1dBWFF5bWtRTlQwVUtwQ2RUaTdTVzlzY3k4a1BtMXhuZy1jSm0zZHJzRW5SeDhzVUQyVlFFOGtFWEpzZGxpaXp1RzNmalJvZkFwd2NiWTA?oc=5",
-          "summary": "Homenaje a Landriscina: “Estamos festejando la mejor vida que tuvo Luis” R2820",
-          "published": "2026-12-27T14:33:52+00:00",
+          "title": "Un joven de 25 años murió ahogado al cruzar a caballo un arroyo crecido",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQamVSbkFVVnEydFNWT3dZSS1RRjJsZGtsV0hhV196MXk2dHRRQ0t5bWVHOWxwZjB3YWkyQ2FDZGhRdklYRW9LeVBUTnA3LXE4RGZCMFNrdHFfazQ0SGpjWXhCQWg0cnhORmtPdVExVnBTNzlyWktyN2J4NjZUOHo3VTFwbzNKa0hDNVRvbXpVVUVQWFN6Y2tRaDlWd0VWZS1HMjVOcXhFYnM4ZUQ4TnlVV2ZMUTR6UjZnWEhiTtIBwgFBVV95cUxNa3p3OFd6R2ppNTk1N3RQSDFVOEQxZXpxSDVBOUtVa1BjMWpDbFQtNG1xcGd0aHN6ZzA5RG9WenZWSGphVnVoNklfRVFYRHhITm5YU3l1Tl90NW1PR0kwQzdOV09xOU1WN1NUNmt1MWpvY0Jtakx1YjRiakZuckEyX0Q2WWZoUDlLVmdnTTl5TGlLbXZYSG10OWV5cHVSdGtsaThQMHluSFBGVFZVNGlvUU52U2xtWktDZkNkOURndGFtZw?oc=5",
+          "summary": "Un joven de 25 años murió ahogado al cruzar a caballo un arroyo crecido R2820",
+          "published": "2026-12-28T17:46:28+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -106,10 +106,10 @@
           "source_image": "https://www.r2820.com/images/custom/logo-social.jpg?_v=v3-45"
         },
         {
-          "title": "El río roza la evacuación y vecinos del Camino de la Costa sacan sus pertenencias",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHlnU3gxamFNUl93U0RnVkRucjZlc1dVdjlmZkhsME5Eakxzamt6YXUwU3drNlBpX1dBeTVlQ1BaRGFPbHBVbE9rV1FidF9ZYUptWVZyRGw5eGN4MDB4VVVRX3NFX1N5RWY1b0ZQaEoyMDFUUEVGYU9PVnNrSXZHZnpBYnNtT2tMYjMxTnN6bjBjOXpCblNHODNjTktjVTNYSUZoRHB3RmRMaDNMVmJ0YllyZkEwNWJGUWhoWTBUWlFSbFcxeXU0WmZ30gHPAUFVX3lxTFBNU0FCRDBHRm1YaDEwWERyeXJyLTZYZFgyLXRMeUx5cTE1cFdackIzWXlEVTA4ZzBMYU5MTmloY2hHZlozRFpRZ1ZWMUZPWlNuSTlrR1NnMEVMZTNKY1ZSLTFLSV81S0hUc0VfVERNeUZYYkhaN0JWNTlHQzRTek81ZUg3QXVmcDAwWndWbE9QM2V6VU5BdDdFRzFLemdMcmdiUGpPWUdoY25KOHRPTDNkRk9ZaFVvcHRseDc4UFlIYzlzZFlLWkIwNkpTR0NtRQ?oc=5",
-          "summary": "El río roza la evacuación y vecinos del Camino de la Costa sacan sus pertenencias R2820",
-          "published": "2026-12-28T02:42:06+00:00",
+          "title": "Sin evacuados, el río Gualeguaychú se mantiene alto pero dependerá del Uruguay",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcW9RM0RUZzI0N0U5b1pQcWYzcXlZUzhlMUZBeUtMeGtqN0Y0RTV4NzRQOFU2YkNwbGY1NDN0UUM2cThSTnEwTndGN3J6Z1hIRjdiWXRmX3dzUk9nYzQ4LVhQRjJLMVdubGYtcnBETVlHTXR5RTRudWxXaDFmN1JpUXhrS3NEcnpuTVhfTE1rWUs1a09XTjl4QXNTZ0JoNG5VdTZXdXV3dGFBcVg0eDdZM3N6SUtCbVlBUWxnSlRsSld1YWxO0gHKAUFVX3lxTE8zMy1PYWNIWkZaUllXelhnU2JJSGhpUVM1MURDVzRGeHhtRWRUMFBVWGhYb3BaWlRYcVVzLXVjM0E5c2VpYThXSUpMZDBGa2tzdU94RjdzcVNvaHR4Q1dnUjI1ZXZuSE15ejhxanJwUGxSam5kVGVvTF9zNjFFOUxLam1ST0RsellNYW9haXc5SzZvbWJpUGVNQkZaRXppRElwWjFpeXp5WjBvcnNYSkRWNEtMekZmanBRZUZKemZMVlllcnVCdkxBcnc?oc=5",
+          "summary": "Sin evacuados, el río Gualeguaychú se mantiene alto pero dependerá del Uruguay R2820",
+          "published": "2026-12-28T14:53:49+00:00",
           "source": "R2820",
           "source_url": "https://www.r2820.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -126,10 +126,10 @@
       "homepage": "https://www.elonce.com/",
       "items": [
         {
-          "title": "Alerta amarilla por tormentas en Entre Ríos: prevén granizo, lluvias y ráfagas de hasta 90 km/h - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0RjQ2pSbHF6dS1SWUVUam4tT09NN2pSaW5rVGRLUmhlRVN6QXloTTNpV1dacUJNa3ZlQjJ5d1UxLTc2WkRESktlWXFBSEJRSExjeVBxalVTZDNwZWRzOXFhNHpkRFhrTWpzUUFEeTFtLVp3U3VfeVV4cU9CUFplY0J4N08xd3FNaTJWaFdwMUZzWHp6ZnAzY1NUT3RDa0Z4OUhUVHZvbTLSAaIBQVVfeXFMTndtQW56aVhZRE9RcUtrWG52YncyTzhCd0dEamdnVVlPemdBeVAyd3B2SGtSOFA5R1oyLW84UnRhQ05pTjN3NHVsWDloZFhqVThuRFRKZ3lrUWptSHdyc2VpN3pON0lXZmQ3a1AzSWNJS2JEOTlfS05BSjBQR1FTYnpVMXRVNkVmUklLVC1oVW9CRGp5Q1ZkOTdBYkF0ZHk5Smh3?oc=5",
-          "summary": "Alerta amarilla por tormentas en Entre Ríos: prevén granizo, lluvias y ráfagas de hasta 90 km/h Elonce.com",
-          "published": "2026-12-28T07:48:08+00:00",
+          "title": "Una mujer murió tras un conflicto entre familias que involucró a unas 50 personas - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYkZHYjBUUEdJQVgxck0wcG9WV1JWRVpvbC1iX1JLcktKcGVWUTNyQXc2MkZkNkEzLVN6bXBpaHlDM3l3SENQWl90LTBiaVpqelVDUmVNeWJnZVVMcWNjS0F5TzhNeDN3R29HNzlLMjlQQTZlQXFFZ0l3UDVjRHIxcURfZ01heHVUZWE5aVBZMEJubVlYZ0dBQ3BqcHFKUm5Z0gGXAUFVX3lxTFA5eFFSZU5wY2NiX3B2NzNOZ3hXVTEwOWdGa2lmaU1TeFJ0cldmakprWDhGaW1PczB4Z3ZOQnhzdXhvbV9KajB2bGNPNnl5c0h3R0FVRXdmMTBMYktLd2FLZDMxeDNxeG9ESVItbUxTOGZFZFdwdGZMY3BudlV0dWtJckwyblVrT1prWFlsOVdHTUs0cGgycUU?oc=5",
+          "summary": "Una mujer murió tras un conflicto entre familias que involucró a unas 50 personas Elonce.com",
+          "published": "2026-12-28T12:19:03+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -137,10 +137,10 @@
           "source_image": "https://www.elonce.com/galeria/sitio/marca-de-agua4-jpg.jpg"
         },
         {
-          "title": "Yacyretá informó que el caudal del río Paraná superó en 113% el promedio histórico de diciembre y anticipa descenso gradual - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEJBNmppeGhGLV9MRmNTUDFQbU9GQlVEQ3BnSG9JcHlDVkY3REFGY21FQmtMXzVRbUNSVWFpMldVZlk4RUJER0xtblBXRDVWcVJCbmVsNm16a2hyRURKcW9yZjZYaTBSVVJMNUN0TDA5c1FWaXZwWXBLeW1WZHp0cTlaTkhyb29nSS1uaFVjalh2S0pyVlJVaUVoclQ2N3lUaUJGbW5DLXhtdEJDV3hacmJyb1RwNEJFclgwaXExOXBTQ2htZ2tMeXBFY1RZUWdURXhTMUVDeGZYX0tkaHfSAdcBQVVfeXFMTVdiRnBBVXFyZWRFTlVfRGViOUlDTjdRNUZvaVp5NEVsNXgzUlRXZ1Z1aF9QbEdYMEdRV2Rqc0tCd2gzc1FPX3RRSUlTUXNDbGNDeFFOdDNiN0I3eFJTQnpNb1BsanY2ajQ4b1pXZHVJTnZJeTc2ZWVDaVd4Mk90UFZpZkplVmFSZC13d0lsWldBVUt6RmxuUldXUVBYX1VxUEFxVEdmeVBRTFZnb2VMZDVPVGpFU1FIb1JaMktpaUVOVGtCSGRpU1F4MElMTElDWmZjSWtGeDg?oc=5",
-          "summary": "Yacyretá informó que el caudal del río Paraná superó en 113% el promedio histórico de diciembre y anticipa descenso gradual Elonce.com",
-          "published": "2026-12-27T21:44:49+00:00",
+          "title": "Alerta amarilla por tormentas en Entre Ríos: prevén granizo, lluvias y ráfagas de hasta 90 km/h - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0RjQ2pSbHF6dS1SWUVUam4tT09NN2pSaW5rVGRLUmhlRVN6QXloTTNpV1dacUJNa3ZlQjJ5d1UxLTc2WkRESktlWXFBSEJRSExjeVBxalVTZDNwZWRzOXFhNHpkRFhrTWpzUUFEeTFtLVp3U3VfeVV4cU9CUFplY0J4N08xd3FNaTJWaFdwMUZzWHp6ZnAzY1NUT3RDa0Z4OUhUVHZvbTLSAaIBQVVfeXFMTndtQW56aVhZRE9RcUtrWG52YncyTzhCd0dEamdnVVlPemdBeVAyd3B2SGtSOFA5R1oyLW84UnRhQ05pTjN3NHVsWDloZFhqVThuRFRKZ3lrUWptSHdyc2VpN3pON0lXZmQ3a1AzSWNJS2JEOTlfS05BSjBQR1FTYnpVMXRVNkVmUklLVC1oVW9CRGp5Q1ZkOTdBYkF0ZHk5Smh3?oc=5",
+          "summary": "Alerta amarilla por tormentas en Entre Ríos: prevén granizo, lluvias y ráfagas de hasta 90 km/h Elonce.com",
+          "published": "2026-12-28T07:48:08+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -157,10 +157,10 @@
       "homepage": "https://www.pagina12.com.ar/",
       "items": [
         {
-          "title": "La seguridad informática del Estado, amputada por la motosierra - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFNna2xhMURFU0FUanpMckhBZGVzLWItMzNTcW9UcXNIeDVjU3pYWDZZdXdzRmtMUFBwbUhVdXBjWkFRZ29yZXlpcEloQ3BSQ2hTQWRVZkh0djlBWkN4RFFlVkg4aW9rTmVFOHN1Q3hfazdXZlFGeFJ3UWpuQnlBVDNvMldacW1ueFRVZUpzUjZOUnpNSUZxVWZybWYxSy1HTGM2ZQ?oc=5",
-          "summary": "La seguridad informática del Estado, amputada por la motosierra Página|12",
-          "published": "2026-12-26T23:52:54+00:00",
+          "title": "En Cuba no es el petróleo - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44WFNMaDRXazFrZ2dCeFh3VzNJT09odEdwd29taE9nanFjZm94bG9NaktFQ2QwRU1CbUZCcGs1T2E4WHRrWXpzZ1hscXc1NzJzN3dwOUpUNXhxZ1JsdF9wV01PUUU0eTRUUVVSaVRxSQ?oc=5",
+          "summary": "En Cuba no es el petróleo Página|12",
+          "published": "2026-12-27T22:18:06+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
