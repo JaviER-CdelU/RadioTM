@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:15:11.797775+00:00",
+  "updated_at": "2027-01-01T16:43:43.405611+00:00",
   "status": "partial",
   "description": "Titulares y enlaces; el contenido completo permanece en el medio original.",
   "groups": [
@@ -10,6 +10,17 @@
       "type": "Web",
       "homepage": "https://lacalle.com.ar/",
       "items": [
+        {
+          "title": "Regresan en enero las Escenificaciones Teatrales - lacalle.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhLUNBSFQxbjEwUE1XUnYtWThkb2FiZERuUVhKZkYtYXNOenNOb1dNY05VdXRVcG41WlVzS2FiNXMzYUtWOUxfbkV4aDgtb2w2NElPbmk2MVdhV016MUt4MHo4MkE2M2QxWU5UeG05UmJsMU01S0ZjejRQaEg?oc=5",
+          "summary": "Regresan en enero las Escenificaciones Teatrales lacalle.com.ar",
+          "published": "2026-12-31T20:33:14+00:00",
+          "source": "Diario La Calle",
+          "source_url": "https://lacalle.com.ar/",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
+          "source_image": ""
+        },
         {
           "title": "Municipio y sector turístico fortalecen el trabajo conjunto - lacalle.com.ar",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSThJeEFFdnJKREVfTlJ6cVlYaFBadFhWVGt3andrbkRuLXVnMXBWdG42V0tydXRCTFRoaEx2enBxWEUwTDJod2lVbURQOVVzRmFYQ25zdVpyLVV6QzB3QXN1TlJ5NWVVY2lUZHZEZXJRck5Lcm0xQ3JBenM3TE96bzVySnJhdmxoZGlB?oc=5",
@@ -26,17 +37,6 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHJnRW5BVV9LbkpRX1FlYmdRMk52eGwtdzYzeXhJaV9LenBNcmhmYzM4cm43STlHTDdTWk5ZQURRMDNBUHRsWFBfOE1UT1VGRzJkdTZkZUtQZmZXRU9STTRLUjRhd0xicmxGQUgwY3dOZVE0bktndlo3cG1ZdHkyT0w4MDJNQzNyQU9XdnpuNVZfR3Fm?oc=5",
           "summary": "Más de 3.000 alumnos participaron del programa Kayak para Escuelas lacalle.com.ar",
           "published": "2026-12-28T15:16:51+00:00",
-          "source": "Diario La Calle",
-          "source_url": "https://lacalle.com.ar/",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "source_logo": "https://www.google.com/s2/favicons?domain=lacalle.com.ar&sz=128",
-          "source_image": ""
-        },
-        {
-          "title": "La Fiesta de la Playa sigue vendiendo entradas por internet - lacalle.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzd3UHNmTlAxWGoyWGNVTnh5eEw3aVVCQ2VvbkN3RE9kMTlwWU5mTFBqTUMtMXl5T00ydWdyNGtHU3NvLVZaX05HdVlYUjljdEUwcUZITTVsejZZaTJrMkxWWi1ERHZFOHduTEdMMWlaOE4zSXdpT3ZFVmpieGItRklWODdoaENJT05r?oc=5",
-          "summary": "La Fiesta de la Playa sigue vendiendo entradas por internet lacalle.com.ar",
-          "published": "2026-12-27T13:20:13+00:00",
           "source": "Diario La Calle",
           "source_url": "https://lacalle.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -64,10 +64,10 @@
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         },
         {
-          "title": "Steren: «Lauritto se olvidó de las 28 viviendas que entregamos juntos, de las 63 paradas y de sus propios números»",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN0RuT01tYXZtWUdGSmRNX2d3cHViaXl4TEdkb0JJY0ZSZThBemFlZjd4T3A3Wk13X21xV0l0Wk1SWm5CcUhqNDd1T19CZ0F2NkxVeElfaEpMV2ZFeDc3MjhwVWxSRGtPWTlrWTV3bUNBRGl6UVJGem8xSXlhQ2VmMjM3SnAzV2dHZnVEeU5QRVJqZmU2Q1pkSFZHRFFST1QzREs0WUxwYkVfbUduWVVKc25fNWlMaTdBUFFCbEwyR1FKTlF2RDNoRnQ3T09BS1ljNGpBSmZ3QkMyNU5yaE5mZl9MdnUxcGlsN0RoVDNucmMyQkUyNWsw0gH8AUFVX3lxTFBIXzRzb0dWSzFqWHJZQWZCbXBIQm5rRG92aU4tWjhrdURJQzRFTy1Cd1NNOGhKbWo4NzlMcjhBTkdpOFliYzNWWFFjZzZmOTg0YjBjU2EwMTJGQkozYkZNeEVpX0kzaTdPLXl5MTRHa21Rc2d1VWM0YmdOWHNqYTY5U3FQQVV6NHM1V2RxMkNQYi1sRE1YWGxqSU1JM0FfaDlLaHhLNVRnY0RjMm5nR2Z5N1hQRjRrZmVGMkw2WmVpZnJHLU03UmlzcWx0b0lJeGJoNE1IM2tYbkJkR0ZDdW10MFlsTG43UlRGRzdka0g2ZGZkYlRIbXh3WDJUTQ?oc=5",
-          "summary": "Steren: «Lauritto se olvidó de las 28 viviendas que entregamos juntos, de las 63 paradas y de sus propios números» La Pirámide",
-          "published": "2026-12-31T16:54:31+00:00",
+          "title": "Balthasar Mettler, el primer bebé de 2027 en Concepción del Uruguay",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLUtoNkpZbTluS2liQnprSTZVblNHenl2dE15YzRoSTE2TGV5MlNRRnhnR0U2cWdJdzJKek1RS25HRlJuOS1wNUhJN3NDRk1SeWlFWUdhWE93RDdxbjdnemFjN0JMblpqWDhCa1ZEbU5IVVdsdmg5UUtobEE0XzBVbnE5VnpvOUVGZk03cTB5bkQzbUNfbWJvVDdxdXo4cmoyQ1gwSVNyMWtONlN3bVFhcnBtbHZqTG54cjYyN9IBwgFBVV95cUxPdlBRdFNaLWYyVUVXZkx3alRyNGRqN0VUQjNpUVZyRnpFQXRQMDZURno0UEZ2MFFEMmM1QUswMmYyQ0Z5ZGVfQVdMM1FxeWlwcUpQalF5dmNFb2xGMWltZnlCajVsY1gzQWRHTHg4aUpqSkZSSnZCd2FpWExGNDNnQ2pkOG5XT28wNTI5QzllR19CVUFRTGV5WEd2V2h1ZFpiTktTMUNKVUpBV1A4a0xfUV9EQ2V1aXBJSVFSZXZ2YWwxZw?oc=5",
+          "summary": "Balthasar Mettler, el primer bebé de 2027 en Concepción del Uruguay La Pirámide",
+          "published": "2027-01-01T13:13:22+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -75,10 +75,10 @@
           "source_image": "https://www.lapiramide.net/images/custom/logo-social.png?_v=v3-27"
         },
         {
-          "title": "Rescataron a un hombre de 74 años que fue arrastrado por la corriente de un arroyo crecido",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT2s3Zk1keGNzdHZUSXFVenV6dVBqOTlQX29tTXZ1UmFYRkM3d2tqTzBhd2s1QW1hV29RVEFaMnpKbzVScDdhaTJjTFBaVDJ5eFlGSlZZVkQ5N2JmQW1seUdYQy0wejVvZzJVWHMtY0xkMnh0VXVKb2c1bklLYXk4R3hMbHBDRDFhSkhCaThWMUZvdDEwWUFuNXdHY1huN1BZSldHc1pETVNlODlRbzhwOXp6dDRWa0t2X19DcE9FdkZrT2dCQ3RHUkVzbklnZnExXzU0MjdTdWdJRFZs0gHiAUFVX3lxTFBtWGNCM1BlcnhfZTFQelZLS1RFMGRBSWl2QXpxRndzQ0JLWk12NE96OHJjeE1mSncwZVZ2NDZNbEtIRnNUN1h1VWlQdjM0MXloZ1lPbmpuemRrSDlULXozRmhZZ0tBRGV2S1N2QWZ1cEltc1JiWDFWM3ltRk4yM0J3R1JtQVEydGZQbU5DMHpjQ21nYUF0S2VuaGhETGgyblNSSE9EclRXZkRxVWVpM2xZSlRsNVFsR0lGU1BaVWMxZ09ad1cxNjJCbmpwZUlEVlRKNU52VTdJSnFIQ0Mwcy1oQlE?oc=5",
-          "summary": "Rescataron a un hombre de 74 años que fue arrastrado por la corriente de un arroyo crecido La Pirámide",
-          "published": "2026-12-31T22:31:16+00:00",
+          "title": "Steren: «Lauritto se olvidó de las 28 viviendas que entregamos juntos, de las 63 paradas y de sus propios números»",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN0RuT01tYXZtWUdGSmRNX2d3cHViaXl4TEdkb0JJY0ZSZThBemFlZjd4T3A3Wk13X21xV0l0Wk1SWm5CcUhqNDd1T19CZ0F2NkxVeElfaEpMV2ZFeDc3MjhwVWxSRGtPWTlrWTV3bUNBRGl6UVJGem8xSXlhQ2VmMjM3SnAzV2dHZnVEeU5QRVJqZmU2Q1pkSFZHRFFST1QzREs0WUxwYkVfbUduWVVKc25fNWlMaTdBUFFCbEwyR1FKTlF2RDNoRnQ3T09BS1ljNGpBSmZ3QkMyNU5yaE5mZl9MdnUxcGlsN0RoVDNucmMyQkUyNWsw0gH8AUFVX3lxTFBIXzRzb0dWSzFqWHJZQWZCbXBIQm5rRG92aU4tWjhrdURJQzRFTy1Cd1NNOGhKbWo4NzlMcjhBTkdpOFliYzNWWFFjZzZmOTg0YjBjU2EwMTJGQkozYkZNeEVpX0kzaTdPLXl5MTRHa21Rc2d1VWM0YmdOWHNqYTY5U3FQQVV6NHM1V2RxMkNQYi1sRE1YWGxqSU1JM0FfaDlLaHhLNVRnY0RjMm5nR2Z5N1hQRjRrZmVGMkw2WmVpZnJHLU03UmlzcWx0b0lJeGJoNE1IM2tYbkJkR0ZDdW10MFlsTG43UlRGRzdka0g2ZGZkYlRIbXh3WDJUTQ?oc=5",
+          "summary": "Steren: «Lauritto se olvidó de las 28 viviendas que entregamos juntos, de las 63 paradas y de sus propios números» La Pirámide",
+          "published": "2026-12-31T16:54:31+00:00",
           "source": "La Pirámide",
           "source_url": "https://www.lapiramide.net/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -126,10 +126,10 @@
       "homepage": "https://www.elonce.com/",
       "items": [
         {
-          "title": "El río creció 57 centímetros en una semana en Paraná y podría llegar a 6,70 metros en 2027 - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1lPS1ROWmVXWlhncVR2QUdYZWxBaEJOUm5QYXdUcDVFQ0NfSWhPVWlLNjA2T0tCNHlBb05YRzA5Wlp1bU1ndFJ4aURJc25BZFhBZk9Bc2tzVUpNeGJ2MnFsQzFpN043bGZVMnNCQVdxYUw4T0xvRllYX1Z5b19Vb25WM2p1OGdDT1FrcVZBWkx5QdIBiwFBVV95cUxNQkFXM3h5c0V1aHJMWE8xOVNzVEExQWw2V3h2Q05YZkI3akpqR1lFbXpmdVY0U1VocjU1SFdXUHpCSlVWVk1zbDBiN000dzEzMXJXSmpqYVYzcWF5Q0VhdWxPYVVWaUZSRzl6VHhUUDJwbll4UmlXcXc3aGRTTjRSbjFtWGtDNGMydTNR?oc=5",
-          "summary": "El río creció 57 centímetros en una semana en Paraná y podría llegar a 6,70 metros en 2027 Elonce.com",
-          "published": "2026-12-31T09:13:05+00:00",
+          "title": "Hong Kong deslumbró con un espectáculo de 5.000 drones para celebrar Año Nuevo: impresionantes videos - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU1pmZkxTck1xbmFZZVpEaThvVlBuVnZ0N1daQ2tuRTFXSmJWOTI0SFJMRHJmOThjbURzOXd2OFNpODRKdHpuVjgyc1ViNF9sRm9LMldkc0QydFQyRjg2SUdZcWdTOW1tSnEzbXNMM21pUlpMLUJVbU5tcWh3bVF2SUNvam1ua2YzMHpYZ2pGQWFDUFlfUUlibUlyWEdwYjBLUjlHUUZlbEhacG1fVmw0MDhpR3N0aG1qaDkwbFQ5OFFuc010bUJzS0I1RTZlS3FydlhLRDF6Y3ZsbFXSAcsBQVVfeXFMT25kYlRCN0lBNWdRbUFrS01Ga01tT0VVT3phS3l6R0ZkTlhjV0dkdjVDS3JlbERUYjd6ZFRtV2RQbDJFVHlfMzdVdXRkWjRiVkZ4N0R2a2g4TEZwR3V1MkdiQ0U1b3RDb3dyc1o2WS13amdTWTRRRW0xaVYyQWN6ekpCaTFPVGJlMHpiRzR0UFJHalZuNG5tWXFFdWhKNDBqSmJVdEZ4RGNnNHBoSnF6SkN5Tzd5eGdwVWNhSG9sWG1xNWhKTUMyd1ZWdGs?oc=5",
+          "summary": "Hong Kong deslumbró con un espectáculo de 5.000 drones para celebrar Año Nuevo: impresionantes videos Elonce.com",
+          "published": "2026-12-31T19:36:00+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -137,10 +137,10 @@
           "source_image": "https://www.elonce.com/galeria/sitio/marca-de-agua4-jpg.jpg"
         },
         {
-          "title": "Crecida del río Paraná en Puerto Sánchez: colocaron barreras de contención y vecinos recibirán el año en la costa - Elonce.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQUVkNWxGcWt6QjRGYUVGRUZWQWU4Vm9UM2FYYXh5eXI5SjAzWDhUek55MWExeDZZUGgxNF8ybFl4VXR3czFvdE4xYkc0ZWtkeHZpWlN3S2dPNzVxSE9OSU1XNTFoSEc3S2gwUVZabV9IdGViQXZ1MG83cjlpTnd3Qk9FNENNeVQ4WE9wNzViM2Y0TGJ4MHJuRVhCaWsxcVdzTnJNMzY0S2JCUE4ySFBNYlJkbk5reWFZNDhXWWFBbWZ5empxNktF0gHDAUFVX3lxTFBZQlhtZXNtbUNHRjJWdkVUcThPNm5BOGwtUDV5VXF3R0VObTNvM3lTN0V2WlRhY0o0OFQzRy1YLTEtZVhaSU5vT1ZLYnFDRkgwWFpNeXM2bHdMQ3FTUXRQX2YtZEUydy1mUHdEdWc5WVNjaDhNWG5wN2JhWmFWalp3bThPS1dvTTJqTTVhYmZ4ZmlYQ3FkWlcxZVd5alZTY1VudnItN0tGeVVYSHBoTlM3M0ZGTkxCQ2czMFVSM1doSlA3SQ?oc=5",
-          "summary": "Crecida del río Paraná en Puerto Sánchez: colocaron barreras de contención y vecinos recibirán el año en la costa Elonce.com",
-          "published": "2026-12-31T18:29:36+00:00",
+          "title": "Rechazaron la prisión domiciliaria de Néstor Pavón, condenado por el femicidio de Micaela García - Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWlNBOUZuY1A4VUhSN1ZpbU5vekpCLW1YOWh5VWxNZE1pX2ZDM2JGenEzV0hmbnpkQzd6NTB1NUZocWVhbUNEdmVlWFRMalRsTkszenczejM0aGRSYjJyR1AxcWNqN180Zk5iQkR0NFFJWFRpTTdVcDBBMlZ3RjNJUXpWZFpQSFFMM240MDNJSTR6WVNDSU9IRVJMaHJLUjRnT0xHN0hpNjY0Njk1RTYyQTdDMWh5RllLUkFGSXBxS3hBU2JTeHJpcWNVcURSZ9IBxAFBVV95cUxQNDhmaVVseE9tWXZjWTVVdnZNVHk2SFVDZmxxbUFWZnJGR0ZCREVJN3AtenJJclVWMjBtWTBvOEtYOXdBRGNmSGxteFNVT2d2YjVLRlQwd1ZicjBScnkzRmhtNHFtQ0lmNER4dDl0NGZZT0Nsbmw2OUstT1ZBMUZNbVJGcmw0S0RkVzY3ejJMZWxQSy16NWxYZmxscWxPckVjTUpFR1VORUVsNXRxX2ZSVWNORWRHdjN4aEo4Vzk1UENMcURr?oc=5",
+          "summary": "Rechazaron la prisión domiciliaria de Néstor Pavón, condenado por el femicidio de Micaela García Elonce.com",
+          "published": "2027-01-01T13:59:02+00:00",
           "source": "Elonce",
           "source_url": "https://www.elonce.com/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -157,10 +157,10 @@
       "homepage": "https://www.pagina12.com.ar/",
       "items": [
         {
-          "title": "Mitos hegemónicos sobre Cuba - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52Q0x0UTk0X0N4aEQwbEdYbWZCY01RVThjUlEzWDI3TDdib3BKLWhIUnlyXzRQMkFkTVFoU0U2UTBFUUQyZzVmUEFDc2t1VmhzODFJeFd3OTlZcXBvMVVjTmdzWVZxaUVuQjMxVTIzTHhNZEdEbHQw?oc=5",
-          "summary": "Mitos hegemónicos sobre Cuba Página|12",
-          "published": "2026-12-30T23:11:43+00:00",
+          "title": "Hallaron el cuerpo de Facundo Herrera, el joven desaparecido tras caer al río Luján - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUNldWlpYWVsVEhPclY3cTlrYk41d3dkUEwzTDNGRzNJOWM3dG05YWRDNXhsb0tUYm1Mdi1sQTJ1X0g0TUNETFQ0M2lKOWlQNTBJUVBuRmxoa0NubHdsUEJmZTB1X0h4UHNoMEpBYUJsUGNDbEZFUlJVWjFDMmtxUDlIcGVGY3VZVUdCV251Y2UxVHB0Nk9sMUZGUkFGQTJ0aV80Y01rcjV2YVhKYXJzdVY2YXNaSGl4T1l6eDB6bE1QOXZ4?oc=5",
+          "summary": "Hallaron el cuerpo de Facundo Herrera, el joven desaparecido tras caer al río Luján Página|12",
+          "published": "2026-12-31T04:48:31+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
@@ -168,10 +168,10 @@
           "source_image": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200"
         },
         {
-          "title": "El cruel año de un asesino consentido - Página|12",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaWdmbUVvSlBndHhNMHBNNmFYejR2OC1VMEttRHVVR0h6bm1ER0ZmVHEydUdjRFB0RDBiY0xTT0k5MkFPc29VZlg4Z3BRTDhmZ2IzMVpxT0pXLW1aRlBPU29PN2NWYy1VbTFxT0RoRUlQRVU1NjJHTGJhS1otdklOeUROdw?oc=5",
-          "summary": "El cruel año de un asesino consentido Página|12",
-          "published": "2026-12-30T15:41:47+00:00",
+          "title": "“No conseguí agarrar a mi hijo, yo fallé” dijo Maria Clara Coutinho, la esposa del arquero del Santos - Página|12",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT2VCbE5QcVcySUkzRGM4cXloQ0tSbjZMX25UdEpDeFNBNGpNUkxjQV8tdE9SRGZ5V05iS2N1NjRZVUV0TEhYWVNVQ1dPcjZxZEhPR1RsdjNuTC10VENnVEJ3czM2QUV0VnBFeGxienNKbnRmbWpBZlhwbFFaREZ0eWRYVTRSSG9EMlM3eFRYaGVxdGo3YVhMbks4aGc1RDZKaDNlV0pGOXhicXpFd2tuaWt5MDF4bXRiTzVDT2d3SmRVNzh4ZHZVNkhBdXBWUWxhR1JR?oc=5",
+          "summary": "“No conseguí agarrar a mi hijo, yo fallé” dijo Maria Clara Coutinho, la esposa del arquero del Santos Página|12",
+          "published": "2026-12-30T20:14:00+00:00",
           "source": "Página/12",
           "source_url": "https://www.pagina12.com.ar/",
           "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
